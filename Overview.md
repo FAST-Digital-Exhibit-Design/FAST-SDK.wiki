@@ -1,47 +1,46 @@
 # Key Concepts
 
-## Activity
+### Activity
 
-An *activity* is shorthand for the digital exhibit experience.
+An activity is shorthand for the digital exhibit experience.
 
-* The *activity* scene is the Unity scene where the digital exhibit experience is primarily defined. 
-* The *activity* software is the executable that results from building the Unity project.
-* The *activity* directory is the root folder that contains all the files and folders needed to run the executable.
+* The activity scene is the Unity scene where the digital exhibit experience is primarily defined. 
+* The activity software is the executable that results from building the Unity project.
+* The activity directory is the root folder that contains all the files and folders needed to run the executable.
 * Etc.
 
-## Assets
+### Assets
 
-> [!NOTE]
-> These aren't the Assets in your Unity project.
+Assets are the media files that are loaded from the file system at runtime. These could be images, videos, or audio. 
+**These aren't the Assets in your Unity project.**
 
-*Assets* are the media files that are loaded from the file system at runtime. These could be images, videos, or audio.
+### Content Skin
 
-## Content Skin
+A content skin is a named collection of *assets* about a specific content topic. Each content skin is like a themed 
+version of the activity.
 
-A *content skin* is a named collection of *assets* about a specific content topic. Each *content skin* is like a themed 
-version of the *activity*.
+### Template
 
-## Template
+A template implements an activity in a way that is content agnostic and is skinnable. It loads a content skin at runtime.
 
-A *template* implements an *activity* in a way that is content agnostic and is skinnable. It loads a *content skin* at runtime.
+### Languages
 
-## Languages
+Each content skin can be translated into multiple languages and those languages are loaded at runtime.
 
-Each *content skin* can be translated into multiple *languages* and those *languages* are loaded at runtime.
+### Settings
 
-## Settings
+Settings are defined in XML files and can be used to specify what content skin to use, what languages to load, 
+what IO connections should be made, etc. Most settings are defined per content skin, since each skin is a 
+variation of the underlying activity.
 
-*Settings* are defined in XML files and can be used to specify what *content skin* to use, what *languages* to load, 
-what IO connections should be made, etc. Most *settings* are defined per *content skin*, since each skin is a 
-variation of the underlying *activity*.
+### Multiple Unity Scenes
 
-## Multiple Unity Scenes
+You must have two scene files when using the SDK. One scene file for handling startup to load dependencies and report 
+progress or errors. And another scene for running the activity. When startup is successful, the activity scene is 
+**additively** loaded because the startup scene will have the GameObjects needed for UDP connections, serial connections, 
+and other dependencies that you will want to access.
 
-It is recommended that you have two scene files when using the SDK. One scene file for handling startup to load dependencies 
-and report progress or errors. And another scene for running the *activity*. When startup is successful, the *activity* 
-scene is **additively** loaded because the startup scene will have the GameObjects needed for UDP connections, serial connections, and other dependencies that you will want to access.
-
-When a Unity application starts, the first thing it will do is load the default scene, which is `scene[0]` in the Unity Editor **Build Settings** window. So, `scene[0]` should be set at the startup scene and `scene[1]` should be set as the *activity* scene.
+When a Unity application starts, the first thing it will do is load the default scene, which is `scene[0]` in the Unity Editor **Build Settings** window. So, `scene[0]` should be set at the startup scene and `scene[1]` should be set as the activity scene.
 
 # File Structure
 
@@ -84,9 +83,41 @@ FAST-Object-Investigation
 
 Most of the key concepts for developing with the FAST SDK are demonstrated in the startup process. 
 
+> [!NOTE]
+> After loading the activity settings, the order of loading other dependencies is flexible.
+
 1. Load the startup scene
 
-    * The startup scene will be set to `scene[0]` and will be loaded first.
+    * The startup scene must be set to `scene[0]` so Unity will load it first by default.
 
-2. Load the activity directory paths
+2. Load the primary directory paths in the FAST file structure
+    
+    * Activity directory path
+    * Application directory path
+    * Assets directory path
+    * Logs directory path
 
+3. Load the activity settings
+
+    * The `config.xml` is loaded to read the content skin name.
+    * The `skinName-settings.xml` is loaded to read the activity settings.
+
+4. Verify the number of displays connected
+
+    * The number of displays required to run the activity is specified in the activity settings.
+
+5. Load the content skin assets
+
+    * The languages to load are specified in the activity settings.
+
+6. Verify IO connections
+
+    * The IO connections could be serial, UDP, or web request connections and are specified in the activity settings.
+
+7. Load custom dependencies
+
+    * The could startup dependencies with your own custom loading scripts or settings.
+
+8. Load the activity scene
+
+    * The activity scene must be set to `scene[1]` so the SDK will additively load it to begin the activity.
