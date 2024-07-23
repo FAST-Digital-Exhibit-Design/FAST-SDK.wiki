@@ -226,7 +226,7 @@ to open the **Build Settings** window.
 > [!WARNING]
 > **Don't** select **Build and Run** because it will start the executable 
 in the root of the Unity project instead of the **Build/Application** folder. 
-doing so will cause all the startup paths to be incorrect and the application won't run.
+Doing so will cause all the startup paths to be incorrect and the application won't run.
 
 * When the build is finished, a File Explorer window to the **Application** 
 folder should open. Double-click on the executable to run it and confirm 
