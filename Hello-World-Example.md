@@ -26,7 +26,7 @@ then select the **Create** button.
 * Save the scene by navaigating Unity's main menu and selecting 
 **File > Save As**. Name it however you want.
 
-OR
+    **OR**
 
 * Manually copy an example Startup scene by navigating to Unity's 
 **Project** window and opening the following path **Packages > FAST SDK > Assets > Scenes**.
