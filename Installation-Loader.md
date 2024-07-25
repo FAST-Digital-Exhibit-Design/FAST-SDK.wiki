@@ -1,0 +1,55 @@
+The `InstallationLoader` component verifies the file and folder structure 
+where this activity is installed.
+
+![Screenshot of StartupManager component in Inspector](images/InstallationLoader-Inspector.png)
+
+## Properties
+
+> [!NOTE]
+> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+
+| Property | Description |
+| :--- | :--- |
+| Editor Install Directory | The directory with the activity file structure to use while developing in the Unity Editor. The path can be absolute or relative to the Unity project folder. |
+
+The following properties are automatically filled in at runtime:
+
+| Property | Description |
+| :--- | :--- |
+| Activity Directory | The path to the root folder where this activity is installed. |
+| Application Directory | The path to the Application folder where this activity is installed. |
+| Assets Directory | The path to the Assets folder where this activity is installed. |
+| Logs Directory | The path to the Logs folder where this activity is installed. |
+
+> [!CAUTION]
+> * If you don't set the **Editor Install Directory** correctly, the startup process 
+will fail in the Editor with errors about not being able to find files and folders.
+
+## Setting the Editor Install Directory
+
+![Screenshot of Editor Install Directory right-click menu in Inspector](images/InstallationLoader-EditorInstallDirectory.png)
+
+When using the Unity Editor, an activity install directory must be provided 
+because the `InstallationLoader` tries to automatically determine all activity file directories. 
+At runtime, `System.IO.Directory.GetCurrentDirectory()` can be used to get the directory where 
+the executable is running from. But from Play mode in the Editor, that current 
+directory is the root of the current Unity project. That's probably not where you've 
+installed the file structure for your activity, so instead the **Editor Install Directory** 
+is used.
+
+To assign the **Editor Install Directory**, right-click on the property 
+name. Then choose either **Select Directory as Relative Path** or 
+**Select Directory as Absolute Path** to open a File Explorer window that 
+lets you select a folder to use.
+
+You might want to use a relative path if you want to store your activity 
+files in your Unity project. For example, in a **Build** folder in the 
+root of your Unity project. The relative path will still work if you send 
+your Unity project to someone else. On the other hand, you might want to 
+use an absolute path if you want to store your activity files outside of 
+your Unity project, in a place that isn't user specific. For example, in 
+**C:/Exhibits/ProjectName/ActivityName** or something similar. 
+
+## See also
+
+* [InstallationLoader class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_installation_loader.html)
