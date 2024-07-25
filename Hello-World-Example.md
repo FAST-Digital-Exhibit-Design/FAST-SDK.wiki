@@ -134,13 +134,13 @@ file and fill it in as follows:
 </ActivitySettings>
 ```
 
-### 6. Create the `ActivitySettings` script:
+### 6. Create the ActivitySettings.cs script:
 
 * In Unity, create a new **C# Script** called **ActivitySettings.cs**.
 
 * Edit the **ActivitySettings.cs** script to the following:
 
-``` CSharp
+``` csharp
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -174,7 +174,7 @@ that let's select a folder to use.
 
 * Select the **SettingsLoader (Required)** Game Object.
 
-* From the **Project** window, drag and drop the `ActivitiySettings.cs` script 
+* From the **Project** window, drag and drop the **ActivitiySettings.cs** script 
 into the **Settings Script** property on the **Activity Settings** Component 
 in the **Inspector** window.
 
