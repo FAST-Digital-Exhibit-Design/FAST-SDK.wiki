@@ -29,7 +29,7 @@ public class CustomStartupLoader : StartupLoader
 ## Properties
 
 | Property | Description |
-| --- | --- |
+| :--- | :--- |
 | Loading Message Duration | The amount of time in seconds to show a loading progress message from this `StartupLoader`. |
 | Loading Event | Calls the function(s) subscribed to this UnityEvent when there is a loading progress message. Add a callback to `LoadingScreenManager.UpdateProgressMessage()` to display this message on the loading screen.|
 | Error Event | Calls the function(s) subscribed to this UnityEvent when there is an error message. Add a callback to `LoadingScreenManager.UpdateErrorMessage()` to display this error on the loading screen.|

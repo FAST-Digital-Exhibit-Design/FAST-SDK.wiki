@@ -9,9 +9,11 @@ Just be sure to verify that the properties are configured as desired.
 
 ## Properties
 
+> [!NOTE]
+> Properties not listed here are inherited from [Singleton](Singleton)
+
 | Property | Description |
-| --- | --- |
-| Dont Destroy On Load | Set to true if this GameObject should not be destroyed when loading a new scene. |
+| :--- | :--- |
 | Hide Cursor | Set to true if the cursor should be hidden on startup. |
 
 ## See also

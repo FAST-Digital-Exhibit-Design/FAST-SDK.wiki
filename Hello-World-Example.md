@@ -170,7 +170,7 @@ you can type it in.
 > [!TIP]
 > You can right-click on the property name to choose **Select Directory as Relative Path** 
 or **Select Directory as Absolute Path** to open a File Explorer window 
-that let's select a folder to use.
+that lets you select a folder to use.
 
 * Select the **SettingsLoader (Required)** Game Object.
 

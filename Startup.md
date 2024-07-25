@@ -30,7 +30,7 @@ activated to help reduce burn-in on TVs or monitors.
 
     * **[Marker Tracking Settings Loader](Marker-Tracking-Settings-Loader)** 
 
-* **[Loading ScreenManager](Loading-Screen-Manager)**
+* **[Loading Screen Manager](Loading-Screen-Manager)**
 
 * **[Loading Progress](Loading-Progress)**
 

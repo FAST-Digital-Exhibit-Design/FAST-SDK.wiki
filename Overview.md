@@ -65,7 +65,7 @@ FAST-Object-Investigation
 └───Logs
 ```
 | File or Directory | Description | Notes |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | FAST-Object-Investigation | The activity directory, it is the root of the file structure. | This directory is required, but the name can be customized. |
 | config.xml | The XML file where the content skin to use is specified. | This file is required. |
 | Application | The application directory, it is where the Unity build files should be stored. | This directory is required. |

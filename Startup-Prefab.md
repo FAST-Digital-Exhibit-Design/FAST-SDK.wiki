@@ -14,7 +14,7 @@ this scene.
 
 ## Components
 | Component | Configuration |
-| --- | --- |
+| :--- | :--- |
 | Application | Mouse cursor set to hide in a build but the Editor. |
 | Key Binding | Default key presses for quit, show/hide mouse cursor, and fullscreen/windowed toggle.|
 | Startup Manager | Updates the progress bar during startup and shows a white screen when the Activity scene is loaded.|

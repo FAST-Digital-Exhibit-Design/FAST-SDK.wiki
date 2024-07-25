@@ -15,9 +15,13 @@ On the other hand, if you want to trigger another callback on the **Loading Even
 ## Properties
 
 | Property | Description |
-| --- | --- |
+| :--- | :--- |
 | Loading Event | Calls the function(s) subscribed to this UnityEvent when a `StartupLoader` is done loading. This is preconfigured to update the loading progress bar. |
 | Success Event | Calls the function(s) subscribed to this UnityEvent when all `StartupLoaders` are done loading. This is preconfigured to turn off the loading screen and turn on a a white screen saver (to help reduce display burn-in).|
+
+The following properties are automatically filled in at runtime:
+| Property | Description |
+| :--- | :--- |
 | Startup Loaders | The list of `StartupLoaders` to load, which is automatically filled at runtime. |
 
 ## See also
