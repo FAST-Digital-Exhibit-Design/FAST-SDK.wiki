@@ -21,7 +21,7 @@ The following properties are loaded from settings, if they are defined, otherwis
 | Is Keypress Input | Set to `true` if key and mouse button press input should dismiss the white screen. |
 | Is Serial Input | Set to `true` if serial input should dismiss the white screen. |
 | Serial Input Count | The number of serial messages that must be recieved to dismiss the white screen. |
-| Is Udp Input | Set to true if UDP input should dismiss the white screen. |
+| Is Udp Input | Set to `true` if UDP input should dismiss the white screen. |
 | Udp Input Count | The number of UDP datagrams that must be recieved to dismiss the white screen. |
 
 
