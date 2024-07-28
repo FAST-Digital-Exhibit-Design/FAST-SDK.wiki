@@ -5,7 +5,7 @@ Since the `Application` component is part of the **FAST Startup** scene
 and the **Startup Prefab**, you shouldn't need to manually add this component. 
 Just be sure to verify that the properties are configured as desired.
 
-![Screenshot of Application component in Inspector](images/Startup-Application-Inspector.png)
+![Screenshot of Application component in Inspector](images/Application-Inspector.png)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Just be sure to verify that the properties are configured as desired.
 
 | Property | Description |
 | :--- | :--- |
-| Hide Cursor | Set to true if the cursor should be hidden on startup. |
+| Hide Cursor | Set to `true` if the cursor should be hidden on startup. |
 
 ## See also
 

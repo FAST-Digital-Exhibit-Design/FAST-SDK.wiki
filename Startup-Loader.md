@@ -24,7 +24,7 @@ public class CustomStartupLoader : StartupLoader
 }
 ```
 
-![Screenshot of StartupManager component in Inspector](images/Startup-StartupLoader-Inspector.png)
+![Screenshot of StartupManager component in Inspector](images/StartupLoader-Inspector.png)
 
 ## Properties
 

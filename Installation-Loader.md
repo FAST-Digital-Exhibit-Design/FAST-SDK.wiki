@@ -1,7 +1,7 @@
 The `InstallationLoader` component verifies the file and folder structure 
 where this activity is installed.
 
-![Screenshot of StartupManager component in Inspector](images/InstallationLoader-Inspector.png)
+![Screenshot of InstallationLoader component in Inspector](images/InstallationLoader-Inspector.png)
 
 ## Properties
 

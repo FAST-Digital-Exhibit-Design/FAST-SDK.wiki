@@ -10,7 +10,7 @@ don't want to show the white screen after startup, remove it from the **Success 
 On the other hand, if you want to trigger another callback on the **Loading Event** or 
 **Success Event**, add it.
 
-![Screenshot of StartupManager component in Inspector](images/Startup-StartupManager-Inspector.png)
+![Screenshot of StartupManager component in Inspector](images/StartupManager-Inspector.png)
 
 ## Properties
 

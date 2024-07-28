@@ -10,7 +10,7 @@ and drop it into your project's **Assets** folder to copy it. The
 content of the **Startup Prefab** is already included and unpacked in 
 this scene.
 
-![Screenshot of Startup Prefab asset in Hierarchy](images/Startup-Prefab-Hierarchy.png)
+![Screenshot of Startup Prefab asset in Hierarchy](images/StartupPrefab-Hierarchy.png)
 
 ## Components
 | Component | Configuration |
