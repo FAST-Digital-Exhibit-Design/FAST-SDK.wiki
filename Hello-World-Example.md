@@ -1,13 +1,13 @@
 This example provides step-by-step instructions to configure the FAST SDK 
 startup process.
 
-# Before You Begin
+## Before You Begin
 
 * Create a new Unity project with a default scene
 * Follow the [Installation](installation) instructions add the FAST SDK 
 and its dependencies to your project
 
-# Procedure
+## Procedure
 
 ### 1. Create the Activity scene:
 

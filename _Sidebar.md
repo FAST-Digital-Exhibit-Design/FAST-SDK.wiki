@@ -1,6 +1,7 @@
 # [Getting Started](Home)
 * ### [Installation](Installation)
-* ### [Overview](Overview)
+* ### [Key Concepts](Key-Concepts)
+* ### [File Structure](File-Structure)
 * ### [Hello World](Hello-World-Example)
 
 # [Startup](startup)

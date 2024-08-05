@@ -1,4 +1,4 @@
-# System Requirements
+## System Requirements
 
 > [!NOTE]
 > Other system configurations may work but were not tested.
@@ -7,7 +7,7 @@
 * Unity Editor 2022.3.0 or later
 * [NaughtyAttributes](https://github.com/dbrizov/NaughtyAttributes) Unity package
 
-# Procedure
+## Procedure
 
 > [!WARNING]
 > If you want to install Unity packages from a Git URL, you must:
