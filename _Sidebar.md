@@ -1,6 +1,4 @@
-# [Home](Home)
-
-# Getting Started
+# [Getting Started](Home)
 * ### [Installation](Installation)
 * ### [Overview](Overview)
 * ### [Hello World](Hello-World-Example)
