@@ -1,9 +1,6 @@
 The **`ImagePlayer`** component plays an image sequence of `Sprites` similar 
 to a GIF. The current image frame is rendered to the UI as an `Image`.
 
-This component was designed primiarily for narration, but it could be used for 
-any type of audio.
-
 > [!NOTE]
 > This script requires an `Image` component, which will be added if one 
 doesn't exist on the `GameObject`.
