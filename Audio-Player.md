@@ -1,0 +1,39 @@
+The **`AudioPlayer`** component plays `AudioClips` from a playlist, which 
+can make it easier to animate a sequence or reuse audio split into separate 
+files. Additionally, audio can be played on multiple channels or specific 
+channels to control the speaker output.
+
+This component was designed primiarily for narration, but it could be used for 
+any type of audio.
+
+> [!NOTE]
+> This script requires an `AudioSource` component, which will be added if one 
+doesn't exist on the `GameObject`.
+
+![Screenshot of AudioPlayer component in Inspector](images/AudioPlayer-Inspector.png)
+
+## Properties
+
+| Property | Description |
+| :--- | :--- |
+| Max Volume | The maximum volume of the `AudioSources` associated with this **`AudioPlayer`**. The volume range is clamped to [0.0, 1.0] |
+| Target Channels | The array to select which channels to use. Set an element to `true` if that index represents a channel to use. |
+| Is Fade Volume On Stop | Set to `true` to fade the volume as the **`AudioPlayer`** stops. |
+| Volume Fade Duration | The volume fade duration in seconds when the **`AudioPlayer`** stops if **`AudioPlayer.isFadeVolumeOnStop`** is set to `true`. |
+| On Clip Start | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` starts playing. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that started playing. |
+| On Clip Stop | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` stops playing before it reaches the end. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that stopped playing. |
+| On Clip End | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` reaches the end. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that reached the end. |
+
+The following properties are automatically filled in at runtime:
+
+| Property | Description |
+| :--- | :--- |
+| Is Running | Indicates the **`AudioPlayer`** is running a play or stop command if `true`. |
+| Progress | Indicates the amount of the playlist that has been played so far. The progress range is normalized to [0.0, 1.0] |
+| Is Paused | Indicates the **`AudioPlayer`** playback is paused during a play command. |
+| Playlist | The list of `AudioClips` that are playing or queued to play when the **`AudioPlayer`** begins playing. This attribute is primarily to make the playlist visible in the Inspector at runtime. Use the **`AudioPlayer`** functions to modify the playlist. |
+
+
+## See also
+
+* [AudioPlayer class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_audio_player.html)
