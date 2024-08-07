@@ -44,6 +44,10 @@
 * **[UDP Connection](UDP-Connection)**
 * **[Web Request](Web-Request)**
 
+## Timers
+* **[Event Timer](Event-Timer)**
+* **[Idle Timer](Idle-Timer)**
+
 ## Singletons
 * **[Singleton](Singleton)**
 * **[Singleton With Instance](Singleton-With-Instance)**
