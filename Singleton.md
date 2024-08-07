@@ -1,0 +1,29 @@
+The **`Singleton`** class provides a simple singleton pattern for classes 
+that inherit from `MonoBehaviour` ***without*** public access to the instance.
+
+> [!WARNING]
+> This implementation is not thread-safe.
+
+## Properties
+
+| Property | Description |
+| :--- | :--- |
+| Dont Detroy On Load | Set to `true` if this `GameObject` should not be destroyed when loading a new scene. |
+
+## Creating a custom `Singleton` class
+``` csharp
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using FAST;
+
+// Pass in the type of the derived class as the T template parameter
+public class CustomSingleton : Singleton<CustomSingleton>
+{
+    // Define your class here
+}
+```
+
+## See also
+
+* [Singleton class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_singleton.html)

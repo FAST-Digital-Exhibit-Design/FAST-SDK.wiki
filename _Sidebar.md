@@ -43,3 +43,7 @@
 * **[Serial Connection](Serial-Connection)**
 * **[UDP Connection](UDP-Connection)**
 * **[Web Request](Web-Request)**
+
+## Singletons
+* **[Singleton](Singleton)**
+* **[Singleton With Instance](Singleton-With-Instance)**
