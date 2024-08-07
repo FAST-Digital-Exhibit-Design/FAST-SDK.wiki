@@ -32,7 +32,7 @@ You can only use the **Default** state once per **`KeyBinding`**.
 Each key press can trigger a **`KeyCommand`** assigned to **`KeyBinding.unityEventKeys`**, 
 **`KeyBinding.gameObjectKeys`**, **`KeyBinding.uiButtonKeys`**, or **`KeyBinding.uiButtonKeys`**. 
 
-> ![NOTE]
+> [!NOTE]
 > All other key command types inherit **`KeyCommand`** properties.
 
 | Property | Description |

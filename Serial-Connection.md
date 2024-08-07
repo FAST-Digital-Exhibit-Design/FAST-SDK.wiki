@@ -1,8 +1,8 @@
 The **`SerialConnection`** component provides methods to communicate over 
 a serial port. Receiving data is threaded for high-performance.
 
-> [!IMPORTANT] This class is designed to communicate over serial using 
-`string` messages, not `bytes`.
+> [!IMPORTANT]
+> This class is designed to communicate over serial using `string` messages, not `bytes`.
 
 ![Screenshot of SerialConnection component in Inspector](images/SerialConnection-Inspector.png)
 
