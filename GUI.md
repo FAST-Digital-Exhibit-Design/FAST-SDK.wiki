@@ -1,5 +1,5 @@
 GUI scripts that provide additional `Canvas` UI components and functionality.
 
-## GUI Scripts
+## GUI Components
 
 * **[Image Player](Image-Player)**
