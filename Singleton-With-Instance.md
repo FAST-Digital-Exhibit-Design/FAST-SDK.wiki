@@ -5,13 +5,9 @@ instance.
 > [!WARNING]
 > This implementation is not thread-safe.
 
-## Properties
+Derive from this class to create your own customized **`SingletonWithInstance`** 
+class.
 
-| Property | Description |
-| :--- | :--- |
-| Dont Detroy On Load | Set to `true` if this `GameObject` should not be destroyed when loading a new scene. |
-
-## Creating a custom `SingletonWithInstance` class
 ``` csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -24,6 +20,12 @@ public class CustomSingleton : SingletonWithInstance<CustomSingleton>
     // Define your class here
 }
 ```
+
+## Properties
+
+| Property | Description |
+| :--- | :--- |
+| Dont Detroy On Load | Set to `true` if this `GameObject` should not be destroyed when loading a new scene. |
 
 ## See also
 
