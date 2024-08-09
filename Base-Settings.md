@@ -1,0 +1,115 @@
+The **`BaseSettings`** is a base class for activity settings which should 
+be used to derive custom activity settings.
+
+> [!WARNING]
+> You must create an activity settings class that derives from **`BaseSettings`**. 
+> You also must have a ***skinName*-settings.xml** file in the root of 
+> each content skin directory. See [File Structure](File-Structure) for 
+> more details about the FAST file structure.
+
+Derive from this class to create your activity settings.
+
+``` csharp
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using FAST;
+
+public class ActivitySettings : BaseSettings
+{
+    // Add your custom settings here
+}
+
+```
+
+## Properties
+
+| Property | Description | Asigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Activity Id | A unique name for the activity. Consider enumerating the name if there are multiple instances of the same activity. For example, "Activity1" or "Activity2". | | X |
+| Log Settings | The [**`LogSettings`**](Log-Settings) for the activity. | | X |
+| Asset Settings | The [**`AssetSettings`**](Asset-Settings) for the activity. | | X |
+| Display Settings | The [**`DisplaySettings`**](Display-Settings) for the activity. | | X |
+| White Screen Settings | The [**`WhiteScreenSettings`**](White-Screen-Settings) for the activity. | | X |
+| Web Request Settings | The list of [**`WebRequestSettings`**](Web-Request-Settings) for each **`WebRequest`** in the activity. | | X |
+| Udp Connection Settings | The list of [**`UdpConnectionSettings`**](Udp-Connection-Settings) for each **`UdpConnection`** in the activity. | | X |
+| Serial Connection Settings | The list of [**`SerialConnectionSettings`**](Serial-Connection-Settings) for each **`SerialConnection`** in the activity. | | X |
+| Alignment Settings | The list of [**`AlignmentTransformSettings`**](Alignment-Transform-Settings) and [**`AlignmentRectTransformSettings`**](Alignment-Rect-Transform-Settings) for each **`AlignmentTransform`** and **`AlignmentRectTransform`** in the activity. | | X |
+
+## Example XML file
+
+This is an abbreviated example **Geology-settings.xml** file from the 
+**FAST Object Investigation** template.
+
+``` xml
+<?xml version="1.0"?>
+<ActivitySettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <activityId>ObjectInvestigationTable</activityId>
+  <logSettings>
+    <isLogging>true</isLogging>
+    <numberOfLogs>10</numberOfLogs>
+  </logSettings>
+  <assetSettings>
+    <languages>
+      <string>EN</string>
+      <string>ES</string>
+    </languages>
+    <prefixFileName>#Skin-#Language-</prefixFileName>
+    <suffixFileName />
+    <prefixErrorMessage />
+    <replacementErrorMessage />
+    <suffixErrorMessage />
+  </assetSettings>
+  <displaySettings>
+    <numberOfDisplays>1</numberOfDisplays>
+    <prefixErrorMessage />
+    <replacementErrorMessage />
+    <suffixErrorMessage />
+  </displaySettings>
+  <whiteScreenSettings>
+    <onScreenMessage />
+    <durationMinutes>0</durationMinutes>
+    <isTouchInput>false</isTouchInput>
+    <isMouseInput>false</isMouseInput>
+    <isAxisInput>false</isAxisInput>
+    <isKeypressInput>false</isKeypressInput>
+    <isSerialInput>false</isSerialInput>
+    <serialInputCount>10</serialInputCount>
+    <isUdpInput>false</isUdpInput>
+    <udpInputCount>1</udpInputCount>
+  </whiteScreenSettings>
+  <udpConnectionSettings id="Computer Vision">
+    <localReceivePort>60000</localReceivePort>
+    <localSendPort>60001</localSendPort>
+    <remoteIpAddress>127.0.0.1</remoteIpAddress>
+    <remotePort>50000</remotePort>
+    <prefixErrorMessage />
+    <replacementErrorMessage />
+    <suffixErrorMessage />
+  </udpConnectionSettings>
+  <alignmentSettings>
+    <AlignmentRectTransformSettings name="Scanner-Progress.png">
+      <position x="0" y="0" z="0" />
+      <rotation z="0" />
+      <scale xyz="0" />
+      <size x="0" y="0" />
+    </AlignmentRectTransformSettings>
+    <AlignmentRectTransformSettings name="Tray-Spotlight.png">
+      <position x="0" y="0" z="0" />
+      <rotation z="0" />
+      <scale xyz="0" />
+      <size x="0" y="0" />
+    </AlignmentRectTransformSettings>
+    <AlignmentRectTransformSettings name="Scanner-Spotlight.png">
+      <position x="0" y="0" z="0" />
+      <rotation z="0" />
+      <scale xyz="0" />
+      <size x="0" y="0" />
+    </AlignmentRectTransformSettings>
+  </alignmentSettings>
+</ActivitySettings>
+```
+
+## See also
+
+* [BaseSettings class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_base_settings.html)

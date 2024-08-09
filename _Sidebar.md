@@ -31,6 +31,21 @@
   * **[Texture From File](Texture-From-File)**
   * **[Video Player From File](Video-Player-From-File)**
 
+## Settings
+* **[Auto-Refresh Settings](Auto-Refresh-Settings)**
+* **[Config Settings](Config-Settings)**
+* **[Base Settings](Base-Settings)**
+* **[Log Settings](Log-Settings)**
+* **[Asset Settings](Asset-Settings)**
+* **[Display Settings](Display-Settings)**
+* **[White Screen Settings](White-Screen-Settings)**
+* **[Web Request Settings](Web-Request-Settings)**
+* **[Udp Connection Settings](Udp-Connection-Settings)**
+* **[Serial Connection Settings](Serial-Connection-Settings)**
+* **[Alignment Transform Settings](Alignment-Transform-Settings)**
+* **[Alignment Rect Transform Settings](Alignment-Rect-Transform-Settings)**
+* **[Marker Tracking Settings](Marker-Tracking-Settings)**
+
 ## [Audio](Audio)
 * **[Audio Player](Audio-Player)**
 * **[Audio Clip Extensions](Audio-Clip-Extensions)**

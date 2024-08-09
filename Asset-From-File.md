@@ -60,6 +60,19 @@ The following properties are automatically filled in at runtime:
 > [!CAUTION]
 > * If you don't include the file extension in the **Base File Name**, the asset won't be able to load.
 
+## Using filename hashtags
+
+If you use the following designated hashtags in the **`AssetSettings.prefixFileName`** 
+or **`AssetSettings.suffixFileName`**, they will automatically be replaced 
+with the correct `string` at runtime. This can be convenient for using a 
+consistent file naming convention.
+
+| Hashtag | Description |
+| :--- | :--- |
+| #Language | Use this `string` to be replaced with the **`Application.language`** at runtime. |
+| #ProductName | Use this `string` to be replaced with the `UnityEngine.Application.productName` at runtime. |
+| #Skin | Use this `string` to be replaced with the **`Application.skin`** at runtime. |
+
 ## See also
 
 * [AssetFromFile class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_asset_from_file.html)
