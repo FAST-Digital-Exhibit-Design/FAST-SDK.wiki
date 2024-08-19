@@ -63,10 +63,10 @@
 * **[Screen Template](Screen-Template)**
 * **[Screen Manager Template](Screen-Manager-Template)**
 
-<!-- ## Transform Alignment
+## Transform Alignment
 * **[Alignment Tool Prefab](Alignment-Tool-Prefab)**
 * **[Alignment Transform](Alignment-Transform)**
-* **[Alignment Rect Transform](Alignment-Rect-Transform)** -->
+* **[Alignment Rect Transform](Alignment-Rect-Transform)**
 
 ## Timers
 * **[Event Timer](Event-Timer)**
