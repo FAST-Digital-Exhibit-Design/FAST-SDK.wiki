@@ -76,7 +76,7 @@
 * **[Singleton](Singleton)**
 * **[Singleton With Instance](Singleton-With-Instance)**
 
-<!-- ## Marker Tracking
+## Marker Tracking
 * **[Marker Tracking System](Marker-Tracking-System)**
 * **[Marker Tool](Marker-Tool)**
   * **[Marker Object](Marker-Object)**
@@ -85,5 +85,4 @@
   * **[Marker Slider](Marker-Slider)**
   * **[Marker Dial](Marker-Dial)**
   * **[Marker Dice](Marker-Dice)**
-  * **[Marker Window](Marker-Window)** -->
-  
+  * **[Marker Window](Marker-Window)**
