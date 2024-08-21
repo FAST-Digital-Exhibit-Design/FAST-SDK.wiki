@@ -14,16 +14,16 @@ attributes and assignments.
 > [!NOTE]
 > Properties not listed here are inherited from [MarkerTool](Marker-Tool)
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Value | Identifies the state of the button as either `up` and `pressed down`. | | |
-| Button Reference Marker | The tracking data for the reference marker. | | |
-| Button Press Marker | The tracking data for the button press marker. | | |
-| Button Reference Point Image | UI `Image` to visualize the position of the reference marker. | | |
-| Button Reference Id Text| UI `TMP_Text` to label the ID of the reference marker. | | |
-| Button Press Image | UI `Image` to visualize the position of the button press marker. | | |
-| Button Press Id Text | UI `TMP_Text` to label the ID of the button press marker. | | |
-| Button Value Text | UI `TMP_Text` to label the **`MarkerButton.value`**. | | |
+| Property | Description |
+| :--- | :--- | 
+| Value | Identifies the state of the button as either `up` and `pressed down`. |
+| Button Reference Marker | The tracking data for the reference marker. |
+| Button Press Marker | The tracking data for the button press marker. |
+| Button Reference Point Image | UI `Image` to visualize the position of the reference marker. |
+| Button Reference Id Text| UI `TMP_Text` to label the ID of the reference marker. |
+| Button Press Image | UI `Image` to visualize the position of the button press marker. |
+| Button Press Id Text | UI `TMP_Text` to label the ID of the button press marker. |
+| Button Value Text | UI `TMP_Text` to label the **`MarkerButton.value`**. |
 
 ## Marker Button Prefab
 

@@ -6,7 +6,7 @@ and **`WebRequestLoader`** settings.
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | A unique name to identify this **`WebRequest`**. | | X |
 | Uri | The target URI for the **`WebRequest`** to communicate with. | | X |

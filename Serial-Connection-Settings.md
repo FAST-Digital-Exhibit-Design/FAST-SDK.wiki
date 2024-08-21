@@ -6,7 +6,7 @@ and **`SerialConnectionLoader`** settings.
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | A unique name to identify this **`SerialConnection`**. | | X |
 | Com Port | The COM port to use for this **`SerialConnection`**. | | X |

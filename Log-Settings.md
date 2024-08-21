@@ -5,7 +5,7 @@ The **`LogSettings`** is a data structure to store logging settings.
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Is Logging | Set to `true` if the previous Unity Player log should be saved to **`InstallationLoader.logsDirectory`** on startup. | | X |
 | Number Of Logs | The number of logs to save before overwriting the oldest one. | | X |

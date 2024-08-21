@@ -12,14 +12,14 @@ tool with default attributes and assignments.
 > [!NOTE]
 > Properties not listed here are inherited from [MarkerTool](Marker-Tool)
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Value | Identifies this window. | | |
-| Window Markers | The tracking data for the markers used by this window.. | | |
-| Window Point Images | UI `Image` to visualize the position of markers used by this window. | | |
-| Window Id Texts| UI `TMP_Text` to label the IDs of the markers used by this window. | | |
-| Window Value Text | UI `TMP_Text` to label the **`MarkerWindow.value`**. | | |
-| Window Mesh Filter | The quad `MeshFilter` to visualize the projection area of this window. | | |
+| Property | Description |
+| :--- | :--- |
+| Value | Identifies this window. |
+| Window Markers | The tracking data for the markers used by this window.. |
+| Window Point Images | UI `Image` to visualize the position of markers used by this window. |
+| Window Id Texts| UI `TMP_Text` to label the IDs of the markers used by this window. |
+| Window Value Text | UI `TMP_Text` to label the **`MarkerWindow.value`**. |
+| Window Mesh Filter | The quad `MeshFilter` to visualize the projection area of this window. |
 
 ## Marker Window Prefab
 

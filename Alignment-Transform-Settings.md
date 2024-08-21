@@ -5,7 +5,7 @@ The **`AlignmentTransformSettings`** is a data structure to store **`AlignmentTr
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Name | The name of the **`AlignmentTransform`**.| | X |
 | Position (x, y, z) | The position of the **`AlignmentTransform`**. | | X |

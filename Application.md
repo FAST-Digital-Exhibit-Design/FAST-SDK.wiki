@@ -1,7 +1,7 @@
-The `Application` component provides access to FAST-related application 
+The **`Application`** component provides access to FAST-related application 
 runtime data through static methods.
 
-Since the `Application` component is part of the **FAST Startup** scene 
+Since the **`Application`** component is part of the **FAST Startup** scene 
 and the **Startup Prefab**, you shouldn't need to manually add this component. 
 Just be sure to verify that the properties are configured as desired.
 

@@ -25,11 +25,11 @@ public class CustomScreenManager : ScreenManagerTemplate<CustomBaseScreen>
 
 ## Properties
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Audio Player | A reference to a [**`AudioPlayer`**](Audio-Player) that will be used for playback of sequential audio that isn't specific to any screen. | | |
-| Current Screen Name | The name of the current, active screen state. | | |
-| Screens List | A list of all the screen states as **`ScreenTemplates`**. | | |
+| Property | Description |
+| :--- | :--- |
+| Audio Player | A reference to a [**`AudioPlayer`**](Audio-Player) that will be used for playback of sequential audio that isn't specific to any screen. |
+| Current Screen Name | The name of the current, active screen state. |
+| Screens List | A list of all the screen states as **`ScreenTemplates`**. |
 
 <!-- TODO: Consider making this just a link in "See also section" --->
 ## Creating a screen manager example

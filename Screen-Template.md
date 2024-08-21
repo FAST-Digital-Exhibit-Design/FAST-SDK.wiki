@@ -48,10 +48,10 @@ public class CustomScreen : BaseScreen
 
 ## Properties
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Is Playing | Returns `true` when the screen is playing its animation. | | |
-| Audio Player | A reference to a [**`AudioPlayer`**](Audio-Player) that will be used for playback of sequential audio. | | |
+| Property | Description |
+| :--- | :--- |
+| Is Playing | Returns `true` when the screen is playing its animation. |
+| Audio Player | A reference to a [**`AudioPlayer`**](Audio-Player) that will be used for playback of sequential audio. |
 
 <!-- TODO: Consider making this just a link in "See also section" --->
 ## Creating a screen example

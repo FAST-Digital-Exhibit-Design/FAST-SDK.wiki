@@ -14,17 +14,17 @@ attributes and assignments.
 > [!NOTE]
 > Properties not listed here are inherited from [MarkerTool](Marker-Tool)
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Value | The dial rotation amount as a `string`. | | |
-| Dial Reference Marker | The tracking data for the reference marker. | | |
-| Dial Rotation Marker | The tracking data for the rotating knob marker. | | |
-| Dial Reference Point Image | UI `Image` to visualize the position of the reference marker. | | |
-| Dial Reference Id Text| UI `TMP_Text` to label the ID of the reference marker. | | |
-| Dial Rotation Point Image | UI `Image` to visualize the position of the rotating knob marker. | | |
-| Dial Rotation Id Text | UI `TMP_Text` to label the ID of the rotating knob marker. | | |
-| Dial Value Text | UI `TMP_Text` to label the **`MarkerDial.value`**. | | |
-| Angle | The dial rotation amount in the range of `[0, 360]` degrees. | | |
+| Property | Description |
+| :--- | :--- |
+| Value | The dial rotation amount as a `string`. |
+| Dial Reference Marker | The tracking data for the reference marker. |
+| Dial Rotation Marker | The tracking data for the rotating knob marker. |
+| Dial Reference Point Image | UI `Image` to visualize the position of the reference marker. |
+| Dial Reference Id Text| UI `TMP_Text` to label the ID of the reference marker. |
+| Dial Rotation Point Image | UI `Image` to visualize the position of the rotating knob marker. |
+| Dial Rotation Id Text | UI `TMP_Text` to label the ID of the rotating knob marker. |
+| Dial Value Text | UI `TMP_Text` to label the **`MarkerDial.value`**. |
+| Angle | The dial rotation amount in the range of `[0, 360]` degrees. |
 
 ## Marker Dial Prefab
 

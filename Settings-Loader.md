@@ -1,8 +1,8 @@
-The `SettingsLoader` component loads the activity configuration and settings 
+The **`SettingsLoader`** component loads the activity configuration and settings 
 XML files on startup.
 
-If the configuration file doesn't exist, it will be written to the `Application.activityDirectory`. 
-And if the settings file doesn't exist, it will be written to the `Application.assetsDirectory`.
+If the configuration file doesn't exist, it will be written to the **`Application.activityDirectory`**. 
+And if the settings file doesn't exist, it will be written to the **`Application.assetsDirectory`**.
 
 ![Screenshot of SettingsLoader component in Inspector](images/SettingsLoader-Inspector.png)
 
@@ -11,24 +11,20 @@ And if the settings file doesn't exist, it will be written to the `Application.a
 > [!NOTE]
 > Properties not listed here are inherited from [Startup Loader](Startup-Loader)
 
-| Property | Description |
-| :--- | :--- |
-| Settings Script | The script (as an asset) that derives from `BaseSettings` to define the settings for this activity. |
-
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| Config Settings | The configuration settings loaded at runtime. The skin is specified here and used to load the correct activity settings. |
-| └ Skin | The name of the skin to load. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Settings Script | The script (as an asset) that derives from `BaseSettings` to define the settings for this activity. | | |
+| Config Settings | The configuration settings loaded at runtime. The skin is specified here and used to load the correct activity settings. | | X |
+| └ Skin | The name of the skin to load. | | X |
 
 > [!CAUTION]
-> * You must assign the **Settings Script** with your own activity settings script that derives from `BaseSettings`.
+> You must assign the **Settings Script** with your own activity settings script that derives from 
+> **`BaseSettings`**.
 
 ### How to create a Settings Script
 
 1. In Unity, create a new **C# Script** and give it a name that makes sense to you. 
-For example, you could call it **ActivitySettings.cs**.
+For example, you could call it `ActivitySettings.cs`.
 
 2. Edit the **ActivitySettings.cs** script to the following:
 

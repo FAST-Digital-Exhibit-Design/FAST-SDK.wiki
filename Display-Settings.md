@@ -5,7 +5,7 @@ The **`DisplaySettings`** is a data structure to store **`DisplayLoader`** setti
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Number Of Displays | The number of displays required to run the activity. | | X |
 | Number Of Logs | The number of logs to save before overwriting the oldest one. | | X |

@@ -1,10 +1,10 @@
-The `ImageFromFile` is a class to help use an image asset loaded from the 
+The **`ImageFromFile`** is a class to help use an image asset loaded from the 
 file system for the current skin in multiple languages. The image asset is 
-automatically assigned to an Image component as a sprite.
+automatically assigned to an `Image` component as a `Sprite`.
 
 > [!NOTE]
-> This script requires an Image component, which will be added if one doesn't 
-exist on the Game Object.
+> This script requires an `Image` component, which will be added if one doesn't 
+exist on the `GameObject`.
 
 ![Screenshot of ImageFromFile component in Inspector](images/ImageFromFile-Inspector.png)
 
@@ -13,23 +13,21 @@ exist on the Game Object.
 > [!NOTE]
 > Properties not listed here are inherited from [Asset From File](Asset-From-File)
 
-The following properties are automatically filled in at runtime:
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Ui Image | The Image component that the image asset is loaded into. If no Image is assigned in the Inspector, it will be retrieved at runtime during `Awake()`. | X | |
 
-| Property | Description |
-| :--- | :--- |
-| Ui Image | The Image component that the image asset is loaded into. If no Image is assigned in the Inspector, it will be retrieved at runtime during `Awake()`. |
-
-The following settings control how the image is loaded and its Sprite is created:
+The following settings control how the image is loaded and its `Sprite` is created:
 
 | Property | Description |
 | :--- | :--- |
 | Image Settings| Stores the image file import settings used by the Unity Editor. It ensures that the image settings used when loading from file at runtime will match the import settings used by the Editor. |
 | └ Load Image At Native Size | Set to `true` if the image should be loaded at its native pixel domensions. |
-| └ Sprite Pivot | Pivot point of the Sprite relative to its graphic's rectangle. Same as `TextureImporterSettings.spritePivot`. |
-| └ Sprite Pixels Per Unit | The number of pixels in the sprite that correspond to one unit in world space. Same as `TextureImporterSettings.spritePixelsPerUnit.` |
+| └ Sprite Pivot | Pivot point of the `Sprite` relative to its graphic's rectangle. Same as `TextureImporterSettings.spritePivot`. |
+| └ Sprite Pixels Per Unit | The number of pixels in the `Sprite` that correspond to one unit in world space. Same as `TextureImporterSettings.spritePixelsPerUnit.` |
 | └ Sprite Extrude | The number of blank pixels to leave between the edge of the graphic and the mesh. Same as `TextureImporterSettings.spriteExtrude.` |
-| └ Sprite Mesh Type | The type of Mesh that Texture Importer generates for a Sprite. Same as `TextureImporterSettings.spriteMeshType`. |
-| └ Sprite Border | Border sizes of the generated sprites. Same as `TextureImporterSettings.spriteBorder.` |
+| └ Sprite Mesh Type | The type of Mesh that Texture Importer generates for a `Sprite`. Same as `TextureImporterSettings.spriteMeshType`. |
+| └ Sprite Border | Border sizes of the generated `Sprites`. Same as `TextureImporterSettings.spriteBorder.` |
 
 ## See also
 

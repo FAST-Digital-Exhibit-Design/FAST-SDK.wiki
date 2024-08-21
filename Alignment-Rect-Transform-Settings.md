@@ -8,7 +8,7 @@ The **`AlignmentRectTransformSettings`** is a data structure to store **`Alignme
 > [!NOTE]
 > Properties not listed here are inherited from [**`AlignmentTransformSettings`**](Alignment-Transform-Settings)
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Size (x, y) | The size of the **`AlignmentRectTransform`**. | | X |
 

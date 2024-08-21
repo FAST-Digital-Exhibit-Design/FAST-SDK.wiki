@@ -14,24 +14,19 @@ doesn't exist on the `GameObject`.
 
 ## Properties
 
-| Property | Description |
-| :--- | :--- |
-| Max Volume | The maximum volume of the `AudioSources` associated with this **`AudioPlayer`**. The volume range is clamped to [0.0, 1.0] |
-| Target Channels | The array to select which channels to use. Set an element to `true` if that index represents a channel to use. |
-| Is Fade Volume On Stop | Set to `true` to fade the volume as the **`AudioPlayer`** stops. |
-| Volume Fade Duration | The volume fade duration in seconds when the **`AudioPlayer`** stops if **`AudioPlayer.isFadeVolumeOnStop`** is set to `true`. |
-| On Clip Start | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` starts playing. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that started playing. |
-| On Clip Stop | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` stops playing before it reaches the end. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that stopped playing. |
-| On Clip End | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` reaches the end. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that reached the end. |
-
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| Is Running | Indicates the **`AudioPlayer`** is running a play or stop command if `true`. |
-| Progress | Indicates the amount of the playlist that has been played so far. The progress range is normalized to [0.0, 1.0] |
-| Is Paused | Indicates the **`AudioPlayer`** playback is paused during a play command. |
-| Playlist | The list of `AudioClips` that are playing or queued to play when the **`AudioPlayer`** begins playing. This attribute is primarily to make the playlist visible in the Inspector at runtime. Use the **`AudioPlayer`** functions to modify the playlist. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Max Volume | The maximum volume of the `AudioSources` associated with this **`AudioPlayer`**. The volume range is clamped to `[0.0, 1.0]` | | |
+| Target Channels | The array to select which channels to use. Set an element to `true` if that index represents a channel to use. | | |
+| Is Running | Indicates the **`AudioPlayer`** is running a play or stop command if `true`. | X | |
+| Progress | Indicates the amount of the playlist that has been played so far. The progress range is normalized to `[0.0, 1.0]` | X | |
+| Is Paused | Indicates the **`AudioPlayer`** playback is paused during a play command. | X | |
+| Is Fade Volume On Stop | Set to `true` to fade the volume as the **`AudioPlayer`** stops. | | | 
+| Volume Fade Duration | The volume fade duration in seconds when the **`AudioPlayer`** stops if **`AudioPlayer.isFadeVolumeOnStop`** is set to `true`. | | |
+| On Clip Start | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` starts playing. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that started playing. | | |
+| On Clip Stop | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` stops playing before it reaches the end. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that stopped playing. | | |
+| On Clip End | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` reaches the end. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that reached the end. | | |
+| Playlist | The list of `AudioClips` that are playing or queued to play when the **`AudioPlayer`** begins playing. This attribute is primarily to make the playlist visible in the Inspector at runtime. Use the **`AudioPlayer`** functions to modify the playlist. | X | |
 
 
 ## See also

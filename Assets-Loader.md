@@ -1,7 +1,7 @@
-The `AssetsLoader` component loads image, video, and audio assets from 
+The **`AssetsLoader`** component loads image, video, and audio assets from 
 the Assets folder where this activity is installed on startup. The assets 
-for the current skin and available languages specified in the `AssetSettings` 
-are loaded into `Application.assets`.
+for the current skin and available languages specified in the **`AssetSettings`** 
+are loaded into **`Application.assets`**.
 
 ![Screenshot of AssetsLoader component in Inspector](images/AssetsLoader-Inspector.png)
 
@@ -12,13 +12,13 @@ are loaded into `Application.assets`.
 
 The following properties are automatically filled in at runtime:
 
-| Property | Description |
-| :--- | :--- |
-| Assets Path | The path to the Assets folder where this activity is installed. |
-| Skin Path | The path to the current skin folder where this activity is installed. |
-| Language Paths | The paths to the available language folders where this activity is installed. |
-| Skin | The current skin for the activity. |
-| Languages | The available languages for the activity. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Assets Path | The path to the Assets folder where this activity is installed. | X | |
+| Skin Path | The path to the current skin folder where this activity is installed. | X | |
+| Language Paths | The paths to the available language folders where this activity is installed. | X | |
+| Skin | The current skin for the activity. | | X |
+| Languages | The available languages for the activity. | | X |
 
 
 ## See also

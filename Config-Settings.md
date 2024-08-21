@@ -8,7 +8,7 @@ settings.
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Skin | The name of the activity skin. | | X |
 

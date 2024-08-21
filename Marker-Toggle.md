@@ -11,19 +11,19 @@ attributes and assignments.
 > [!NOTE]
 > Properties not listed here are inherited from [MarkerTool](Marker-Tool)
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Value | Identifies the state of the toggle that is currently being tracked. | | |
-| Option A | The identifier to use for when state `A` is being tracked. | | |
-| Option B | The identifier to use for when state `B` is being tracked. | | |
-| Option A Marker | The tracking data for the marker used by state `A`.| | |
-| Option B Marker | The tracking data for the marker used by state `B`. | | |
-| Option A Point Image | UI `Image` to visualize the position of the marker used by state `A`. | | |
-| Option A Id Text| UI `TMP_Text` to label the ID of the marker used by state `A`. | | |
-| Option A Value Text | UI `TMP_Text` to label the value of state `A`. | | |
-| Option B Point Image | UI `Image` to visualize the position of the marker used by state `B`. | | |
-| Option B Id Text| UI `TMP_Text` to label the ID of the marker used by state `B`. | | |
-| Option B Value Text | UI `TMP_Text` to label the value of state `B`. | | |
+| Property | Description |
+| :--- | :--- |
+| Value | Identifies the state of the toggle that is currently being tracked. |
+| Option A | The identifier to use for when state `A` is being tracked. |
+| Option B | The identifier to use for when state `B` is being tracked. |
+| Option A Marker | The tracking data for the marker used by state `A`.|
+| Option B Marker | The tracking data for the marker used by state `B`. |
+| Option A Point Image | UI `Image` to visualize the position of the marker used by state `A`. |
+| Option A Id Text| UI `TMP_Text` to label the ID of the marker used by state `A`. |
+| Option A Value Text | UI `TMP_Text` to label the value of state `A`. |
+| Option B Point Image | UI `Image` to visualize the position of the marker used by state `B`. |
+| Option B Id Text| UI `TMP_Text` to label the ID of the marker used by state `B`. |
+| Option B Value Text | UI `TMP_Text` to label the value of state `B`. |
 
 
 ## Marker Button Prefab

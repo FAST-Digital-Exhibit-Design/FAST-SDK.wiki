@@ -6,7 +6,7 @@ The **`WebRequest`** class provides provides the same functionality as
 Properties loaded from settings use **`WebRequestSettings`**, if they 
 are defined. Otherwise the Inspector values are used.
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | Identifies this instance. | | X |
 

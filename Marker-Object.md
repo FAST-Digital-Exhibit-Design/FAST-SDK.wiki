@@ -10,14 +10,14 @@ instantiate this tool with default attributes and assignments for 1 marker.
 > [!NOTE]
 > Properties not listed here are inherited from [MarkerTool](Marker-Tool)
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Value | Identifies this tangible object. | | |
-| Object Markers | The tracking data for the markers used by this tangible object. | | |
-| Object Point Images | UI `Images` to visualize the position of markers used by this tangible object. This will already be assigned if you use the **Marker Object Prefab**. | | |
-| Object Id Text | UI `TMP_Text` to label the IDs of the markers used by this tangible object. This will already be assigned if you use the **Marker Object Prefab**. | | |
-| Object Labels Transform | The parent UI RectTransform that contains the label text for this tangible object. This will already be assigned if you use the **Marker Object Prefab**. | | |
-| Object Name Text | UI `TMP_Text` to label the name of this tangible object based on the name of the `GameObject` this script is attached to. This will already be assigned if you use the **Marker Object Prefab**. | | |
+| Property | Description |
+| :--- | :--- |
+| Value | Identifies this tangible object. |
+| Object Markers | The tracking data for the markers used by this tangible object. |
+| Object Point Images | UI `Images` to visualize the position of markers used by this tangible object. This will already be assigned if you use the **Marker Object Prefab**. |
+| Object Id Text | UI `TMP_Text` to label the IDs of the markers used by this tangible object. This will already be assigned if you use the **Marker Object Prefab**. |
+| Object Labels Transform | The parent UI RectTransform that contains the label text for this tangible object. This will already be assigned if you use the **Marker Object Prefab**. |
+| Object Name Text | UI `TMP_Text` to label the name of this tangible object based on the name of the `GameObject` this script is attached to. This will already be assigned if you use the **Marker Object Prefab**. |
 
 ## Marker Object Prefab
 

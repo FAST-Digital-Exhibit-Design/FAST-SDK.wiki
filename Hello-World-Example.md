@@ -4,7 +4,7 @@ startup process.
 ## Before You Begin
 
 * Create a new Unity project with a default scene
-* Follow the [Installation](installation) instructions add the FAST SDK 
+* Follow the [Installation](installation) instructions to add the FAST SDK 
 and its dependencies to your project
 
 ## Procedure
@@ -46,8 +46,8 @@ to open the **Build Settings** window.
 and drop either missing scene to add it.
 
 * Within the **Scenes In Build** section, drag and drop the scenes 
-to reorder them so the Startup scene is index 0 and the Activity scene 
-is index 1.
+to reorder them so the Startup scene is index `0` and the Activity scene 
+is index `1`.
 
 * Close the **Build Settings** window when you are finished.
 
@@ -65,12 +65,12 @@ compiled build.
 **Assets** folder, and select **Show in Explorer** to open an 
 Explorer window of your Unity project.
 
-* In the root, add a new folder called **Build**.
+* In the root, add a new folder called `Build`.
 
-* Within the **Build** folder create folders for **Application**, 
-**Assets**, and **Logs**.
+* Within the **Build** folder create folders for `Application`, 
+`Assets`, and `Logs`.
 
-* Also within the **Build** folder create a **config.xml** file and 
+* Also within the **Build** folder create a `config.xml` file and 
 fill it in as follows:
 
 ``` XML
@@ -84,14 +84,14 @@ fill it in as follows:
 name you want as long as you are consistent.
 
 * Navigate to the **Build/Assets** folder and create a new folder 
-for the skin assets called **HelloWorld**.
+for the skin assets called `HelloWorld`.
 
 * Within the **HelloWorld** folder create a folder for English assets 
-called **EN** and a folder for non-language assets called **Shared**, 
+called `EN` and a folder for non-language assets called `Shared`, 
 which is a special folder name for assets that will be loaded for 
 all languages.
 
-* Also within the **HelloWorld** folder create a **HelloWorld-settings.xml** 
+* Also within the **HelloWorld** folder create a `HelloWorld-settings.xml` 
 file and fill it in as follows:
 
 ``` XML
@@ -136,7 +136,7 @@ file and fill it in as follows:
 
 ### 6. Create the ActivitySettings.cs script:
 
-* In Unity, create a new **C# Script** called **ActivitySettings.cs**.
+* In Unity, create a new **C# Script** called `ActivitySettings.cs`.
 
 * Edit the **ActivitySettings.cs** script to the following:
 
@@ -164,7 +164,7 @@ this class definition to load/save custom settings.
 
 * In the **Inspector** window, look for the **Editor Install Directory** 
 property on the **Installation Loader** Component and verify that it says 
-**Build** to match the root folder name of our FAST file structure. If not, 
+`Build` to match the root folder name of our FAST file structure. If not, 
 you can type it in.
     
 > [!TIP]

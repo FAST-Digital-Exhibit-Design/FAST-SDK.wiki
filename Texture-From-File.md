@@ -1,6 +1,6 @@
-The `TextureFromFile` is a class to help use an image asset loaded from the 
+The **`TextureFromFile`** is a class to help use an image asset loaded from the 
 file system for the current skin in multiple languages. The image asset is 
-imported as a Texture 2D.
+imported as a `Texture2D`.
 
 ![Screenshot of TextureFromFile component in Inspector](images/TextureFromFile-Inspector.png)
 
@@ -9,11 +9,9 @@ imported as a Texture 2D.
 > [!NOTE]
 > Properties not listed here are inherited from [Asset From File](Asset-From-File)
 
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| Texture | The Texture 2D that the image asset is loaded into. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Texture | The `Texture2D` that the image asset is loaded into. | X | |
 
 ## See also
 

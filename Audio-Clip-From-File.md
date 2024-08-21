@@ -1,4 +1,4 @@
-The `AudioClipFromFile` is a class to help use an audio asset loaded from the 
+The **`AudioClipFromFile`** is a class to help use an audio asset loaded from the 
 file system for the current skin in multiple languages.
 
 ![Screenshot of AudioClipFromFile component in Inspector](images/AudioClipFromFile-Inspector.png)
@@ -8,11 +8,9 @@ file system for the current skin in multiple languages.
 > [!NOTE]
 > Properties not listed here are inherited from [Asset From File](Asset-From-File)
 
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| Audio Clip | The Audio Clip that the audio asset is loaded into. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Audio Clip | The Audio Clip that the audio asset is loaded into. | X | |
 
 ## See also
 

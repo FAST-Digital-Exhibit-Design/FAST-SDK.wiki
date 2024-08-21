@@ -5,7 +5,7 @@ The **`WhiteScreenSettings`** is a data structure to store **`WhiteScreenManager
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | On Screen Message | A message that will be displayed in the center of the screen. For example, `Touch the screen to begin.` | | X |
 | Duration Minutes | The amount of time in minutes that the white screen is shown for. | | X |

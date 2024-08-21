@@ -6,7 +6,7 @@ The **`MarkerData`** is a data structure to store marker tracking data.
 ![Screenshot of MarkerData component in Inspector](images/MarkerData-Inspector.png)
 
 ## Properties
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | The ID number encoded by the pattern on the tracked marker. | X | |
 | X | The normalized X-coordinate of the marker position after it has been filtered/smoothed. This value is normalized `[0, 1]` where `1` is the width of the tracking area. | X | |

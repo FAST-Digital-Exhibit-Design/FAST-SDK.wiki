@@ -24,7 +24,7 @@ public class ActivitySettings : BaseSettings
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Activity Id | A unique name for the activity. Consider enumerating the name if there are multiple instances of the same activity. For example, "Activity1" or "Activity2". | | X |
 | Log Settings | The [**`LogSettings`**](Log-Settings) for the activity. | | X |
@@ -38,7 +38,7 @@ public class ActivitySettings : BaseSettings
 
 ## Example XML file
 
-This is an abbreviated example **Geology-settings.xml** file from the 
+This is an abbreviated example of the **Geology-settings.xml** file from the 
 **FAST Object Investigation** template.
 
 ``` xml

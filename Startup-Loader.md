@@ -1,7 +1,7 @@
-The `StartupLoader` is a base class to help load resources or dependencies 
-on startup. Each type of `StartupLoader` executes different loading steps 
-depending on the resource or dependency, but every `StartupLoader` communicates 
-updates and state to the `StartupManager` and the `LoadingScreenManager`.
+The **`StartupLoader`** is a base class to help load resources or dependencies 
+on startup. Each type of **`StartupLoader`** executes different loading steps 
+depending on the resource or dependency, but every **`StartupLoader`** communicates 
+updates and state to the **`StartupManager`** and the **`LoadingScreenManager`**.
 
 Derive from this class to create your own customized startup loaders for 
 peripherals, settings,, or other dependencies that you want to verify or 
@@ -31,14 +31,14 @@ public class CustomStartupLoader : StartupLoader
 | Property | Description |
 | :--- | :--- |
 | Loading Message Duration | The amount of time in seconds to show a loading progress message from this `StartupLoader`. |
-| Loading Event | Calls the function(s) subscribed to this UnityEvent when there is a loading progress message. Add a callback to `LoadingScreenManager.UpdateProgressMessage()` to display this message on the loading screen.|
-| Error Event | Calls the function(s) subscribed to this UnityEvent when there is an error message. Add a callback to `LoadingScreenManager.UpdateErrorMessage()` to display this error on the loading screen.|
-| Success Event | Calls the function(s) subscribed to this UnityEvent when this `StartupLoader` is done loading. Add a callback to `StartupManager.DoneLoading()` to run the next `StartupLoader`.|
+| Loading Event | Calls the function(s) subscribed to this `UnityEvent` when there is a loading progress message. Add a callback to **`LoadingScreenManager.UpdateProgressMessage()`** to display this message on the loading screen.|
+| Error Event | Calls the function(s) subscribed to this `UnityEvent` when there is an error message. Add a callback to **`LoadingScreenManager.UpdateErrorMessage()`** to display this error on the loading screen.|
+| Success Event | Calls the function(s) subscribed to this `UnityEvent` when this **`StartupLoader`** is done loading. Add a callback to **`StartupManager.DoneLoading()`** to run the next **`StartupLoader`**.|
 
 > [!CAUTION]
-> * If you don't assign the `LoadingScreenManager.UpdateProgressMessage()` and `LoadingScreenManager.UpdateErrorMessage()` callbacks to the **Loading Event** and **Error Event**, then loading progress and error messages won't be shown on the loading screen.
+> * If you don't assign the **`LoadingScreenManager.UpdateProgressMessage()`** and **`LoadingScreenManager.UpdateErrorMessage()`** callbacks to the **Loading Event** and **Error Event**, then loading progress and error messages won't be shown on the loading screen.
 >
-> * If you don't assign the `StartupManager.DoneLoading()` callback to the **Success Event**, then your `StartupLoader` will load but the entire startup process with stop and the activity won't be able to start.
+> * If you don't assign the **`StartupManager.DoneLoading()`** callback to the **Success Event**, then your **`StartupLoader`** will load but the entire startup process with stop and the activity won't be able to start.
 
 ## See also
 

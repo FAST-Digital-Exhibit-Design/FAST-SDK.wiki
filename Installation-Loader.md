@@ -1,4 +1,4 @@
-The `InstallationLoader` component verifies the file and folder structure 
+The **`InstallationLoader`** component verifies the file and folder structure 
 where this activity is installed.
 
 ![Screenshot of InstallationLoader component in Inspector](images/InstallationLoader-Inspector.png)
@@ -8,22 +8,17 @@ where this activity is installed.
 > [!NOTE]
 > Properties not listed here are inherited from [Startup Loader](Startup-Loader)
 
-| Property | Description |
-| :--- | :--- |
-| Editor Install Directory | The directory with the activity file structure to use while developing in the Unity Editor. The path can be absolute or relative to the Unity project folder. |
-
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| Activity Directory | The path to the root folder where this activity is installed. |
-| Application Directory | The path to the Application folder where this activity is installed. |
-| Assets Directory | The path to the Assets folder where this activity is installed. |
-| Logs Directory | The path to the Logs folder where this activity is installed. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Editor Install Directory | The directory with the activity file structure to use while developing in the Unity Editor. The path can be absolute or relative to the Unity project folder. | | |
+| Activity Directory | The path to the root folder where this activity is installed. | X | |
+| Application Directory | The path to the Application folder where this activity is installed. | X | |
+| Assets Directory | The path to the Assets folder where this activity is installed. | X | |
+| Logs Directory | The path to the Logs folder where this activity is installed. | X | |
 
 > [!CAUTION]
-> * If you don't set the **Editor Install Directory** correctly, the startup process 
-will fail in the Editor with errors about not being able to find files and folders.
+> If you don't set the **Editor Install Directory** correctly, the startup process 
+> will fail in the Editor with errors about not being able to find files and folders.
 
 ## Setting the Editor Install Directory
 

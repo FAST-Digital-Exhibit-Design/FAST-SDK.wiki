@@ -12,14 +12,14 @@ attributes and assignments for 6 markers.
 > [!NOTE]
 > Properties not listed here are inherited from [MarkerTool](Marker-Tool)
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Value | Identifies the side of the dice that is currently being tracked. | | |
-| Dice Values | The identifiers to use for each side of the dice when that side is being tracked. | | |
-| Dice Markers | The tracking data for the markers used by this dice. | | |
-| Dice Point Images | UI `Image` to visualize the positions of the markers used by this dice. | | |
-| Dice Id Texts| UI `TMP_Text` to label the IDs of the markers used by this dice. | | |
-| Dice Value Text | UI `TMP_Text` to label the **`MarkerDice.value`**. | | |
+| Property | Description |
+| :--- | :--- |
+| Value | Identifies the side of the dice that is currently being tracked. |
+| Dice Values | The identifiers to use for each side of the dice when that side is being tracked. |
+| Dice Markers | The tracking data for the markers used by this dice. |
+| Dice Point Images | UI `Image` to visualize the positions of the markers used by this dice. |
+| Dice Id Texts| UI `TMP_Text` to label the IDs of the markers used by this dice. |
+| Dice Value Text | UI `TMP_Text` to label the **`MarkerDice.value`**. |
 
 ## Marker Dice Prefab
 

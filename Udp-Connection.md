@@ -8,7 +8,7 @@ Datagram Protocol (UDP). Receiving data is threaded for high-performance.
 Properties loaded from settings use **`UdpConnectionSettings`**, if they 
 are defined. Otherwise the Inspector values are used.
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | Identifies this instance. | | X |
 | Local Receive Port | The port of the local computer to recieve data on. | | X |

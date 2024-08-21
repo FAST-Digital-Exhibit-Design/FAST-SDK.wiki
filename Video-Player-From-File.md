@@ -1,10 +1,10 @@
-The `VideoPlayerFromFile` is a class to help use a video asset loaded from the 
+The **`VideoPlayerFromFile`** is a class to help use a video asset loaded from the 
 file system for the current skin in multiple languages. The video asset is 
-automatically assigned to a Video Player component as a URL.
+automatically assigned to a `VideoPlayer` component as a URL.
 
 > [!NOTE]
-> This script requires a Video Player component, which will be added if one 
-doesn't exist on the Game Object.
+> This script requires a `VideoPlayer` component, which will be added if one 
+doesn't exist on the `GameObject`.
 
 ![Screenshot of VideoPlayerFromFile component in Inspector](images/VideoPlayerFromFile-Inspector.png)
 
@@ -13,11 +13,9 @@ doesn't exist on the Game Object.
 > [!NOTE]
 > Properties not listed here are inherited from [Asset From File](Asset-From-File)
 
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| Video Player | The Video Player component that the video asset is loaded into. If no Video Player is assigned in the Inspector, it will be retrieved at runtime during `Awake()`. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Video Player | The `VideoPlayer` component that the video asset is loaded into. If no `VideoPlayer` is assigned in the Inspector, it will be retrieved at runtime during `Awake()`. | X | |
 
 ## See also
 

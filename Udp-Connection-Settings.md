@@ -6,7 +6,7 @@ and **`UdpConnectionLoader`** settings.
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | A unique name to identify this **`UdpConnection`**. | | X |
 | Local Receive Port | The local port to recieve data from for this **`UdpConnection`**. | | X |

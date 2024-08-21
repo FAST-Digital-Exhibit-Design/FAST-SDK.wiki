@@ -11,7 +11,7 @@ a serial port. Receiving data is threaded for high-performance.
 Properties loaded from settings use **`SerialConnectionSettings`**, if they 
 are defined. Otherwise the Inspector values are used.
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | Identifies this instance. | | X |
 | Com Port | The COM port to use for serial communication. | | X |

@@ -8,7 +8,7 @@ The **`MarkerTrackingSettings`** is a data structure to store **`MarkerTrackingS
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Udp Connection Id | The name of the **`UdpConnection`** with marker tracking data. | | X |
 | Max Num Markers | The maximum number of markers that this marker tracking system can track. This value can be found in the Computer Vision app. | | X |

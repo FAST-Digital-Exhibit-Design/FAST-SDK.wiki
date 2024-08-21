@@ -14,7 +14,7 @@ Assets are the media files that are loaded from the file system at runtime. Thes
 
 ## Content Skin
 
-A content skin is a named collection of *assets* about a specific content topic. Each content skin is like a themed 
+A content skin is a named collection of assets about a specific content topic. Each content skin is like a themed 
 version of the activity.
 
 ## Template

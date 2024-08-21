@@ -1,4 +1,4 @@
-The `DisplayLoader` component verifies the number of displays connected 
+The **`DisplayLoader`** component verifies the number of displays connected 
 and activates them if more than one is required.
 
 ![Screenshot of DisplayLoader component in Inspector](images/DisplayLoader-Inspector.png)
@@ -8,11 +8,9 @@ and activates them if more than one is required.
 > [!NOTE]
 > Properties not listed here are inherited from [Startup Loader](Startup-Loader)
 
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| Num Displays Expected  | The number of displays required to run the activity. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Num Displays Expected  | The number of displays required to run the activity. | | X |
 
 ## See also
 

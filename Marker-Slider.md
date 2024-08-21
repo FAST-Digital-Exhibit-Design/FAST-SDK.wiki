@@ -15,21 +15,21 @@ default attributes and assignments.
 > [!NOTE]
 > Properties not listed here are inherited from [MarkerTool](Marker-Tool)
 
-| Property | Description | Assigned at runtime | Assigned from settings |
-| :--- | :--- | :--- | :--- |
-| Value | Identifies the slider position as normalized value in the range `[0, 1]`. | | |
-| Slider Length | The X-coordinate distance from the reference marker to the knob marker when at the beginning of the slider. | | |
-| Start Marker | The tracking data for the slider start reference marker. | | |
-| End Marker | The tracking data for the slider end reference marker. | | |
-| Knob Marker | The tracking data for the knob marker. | | |
-| Start Point Image | UI `Image` to visualize the position of the slider start reference marker. | | |
-| Start Id Text| UI `TMP_Text` to label the ID of the slider start reference marker. | | |
-| End Image | UI `Image` to visualize the position of the slider end reference marker. | | |
-| End Id Text | UI `TMP_Text` to label the ID of the slider end reference marker. | | |
-| Knob Image | UI `Image` to visualize the position of the knob marker. | | |
-| Knob Id Text | UI `TMP_Text` to label the ID of the knob marker. | | |
-| Value Text | UI `TMP_Text` to label the **`MarkerSlider.value`**. | | |
-| Slide Area Image | UI `Image` to visualize the track the knob slides along. | | |
+| Property | Description |
+| :--- | :--- |
+| Value | Identifies the slider position as normalized value in the range `[0, 1]`. |
+| Slider Length | The X-coordinate distance from the reference marker to the knob marker when at the beginning of the slider. |
+| Start Marker | The tracking data for the slider start reference marker. |
+| End Marker | The tracking data for the slider end reference marker. |
+| Knob Marker | The tracking data for the knob marker. |
+| Start Point Image | UI `Image` to visualize the position of the slider start reference marker. |
+| Start Id Text| UI `TMP_Text` to label the ID of the slider start reference marker. |
+| End Image | UI `Image` to visualize the position of the slider end reference marker. |
+| End Id Text | UI `TMP_Text` to label the ID of the slider end reference marker. |
+| Knob Image | UI `Image` to visualize the position of the knob marker. |
+| Knob Id Text | UI `TMP_Text` to label the ID of the knob marker. |
+| Value Text | UI `TMP_Text` to label the **`MarkerSlider.value`**. |
+| Slide Area Image | UI `Image` to visualize the track the knob slides along. |
 
 ## Marker Slider Prefab
 

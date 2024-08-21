@@ -6,7 +6,7 @@ and **`AssetsLoader`** settings.
 
 ## Properties
 
-| Property | Description | Asigned at runtime | Assigned from settings |
+| Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Languages | The list of languages available in this activity. | | X |
 | Prefix File Name | A `string` that will be added to the front of the **`AssetFromFile.baseFileName`** at runtime. | | X |

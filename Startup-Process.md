@@ -22,8 +22,8 @@ Most of the key concepts for developing with the FAST SDK are demonstrated in th
 
 3. Load the activity settings
 
-    * The `config.xml` is loaded to read the content skin name.
-    * The `skinName-settings.xml` is loaded to read the activity settings.
+    * The **config.xml** is loaded to read the content skin name.
+    * The ***skinName*-settings.xml** is loaded to read the activity settings.
 
 4. Verify the number of displays connected
 

@@ -1,8 +1,8 @@
-The `AssetFromFile` is a base class to help use an asset loaded from the 
+The **`AssetFromFile`** is a base class to help use an asset loaded from the 
 file system for the current skin in multiple languages. Assets are stored 
-in the `Application.assets` dictionary. This class will retrieve the 
-asset by looking it up in the dictionary using `AssetFromFile.Load()` 
-and `AssetFromFile.fileName`.
+in the **`Application.assets`** dictionary. This class will retrieve the 
+asset by looking it up in the dictionary using **`AssetFromFile.Load()`** 
+and **`AssetFromFile.fileName`**.
 
 > [!NOTE]
 > Only one skin can be loaded at a time, but you can load multiple languages 
@@ -10,9 +10,9 @@ and `AssetFromFile.fileName`.
 > for a template experience without any programming or rebuilding the executable.
 
 > [!TIP]
-> Use `AssetFromFile` to automatically switch the current language of an 
-> asset for you. When `Application.ChangeLanguage()`, `Application.ChangeLanguageByIndex()`, 
-> or `Application.ChangeLanguageByName()` is called, any `AssetFromFiles` 
+> Use **`AssetFromFile`** to automatically switch the current language of an 
+> asset for you. When **`Application.ChangeLanguage()`**, **`Application.ChangeLanguageByIndex()`**, 
+> or **`Application.ChangeLanguageByName()`** is called, any **`AssetFromFiles`** 
 > that exist when the Activity scene loaded, will automattically be reloaded 
 > in the new language.
 
@@ -51,26 +51,16 @@ public class CustomAssetFromFile : AssetFromFile
 
 ## Properties
 
-| Property | Description |
-| :--- | :--- |
-| Base File Name | The name of the asset with the file extension, but without the prefix or suffix. |
-| Is Shared By All Languages | Set to `true` if this asset is the same across all languages and can be shared.|
-
-The following properties are loaded from settings:
-
-| Property | Description |
-| :--- | :--- |
-| Prefix File Name | A string loaded from `AssetSettings` that will be added to the front of the **Base File Name** at runtime. |
-| Suffix File Name | A string loaded from `AssetSettings` that will be inserted to the end of the **Base File Name**, but before the extension, at runtime. |
-
-The following properties are automatically filled in at runtime:
-
-| Property | Description |
-| :--- | :--- |
-| File Name | The full file name combined from the **Prefix File Name**, **Base File Name**, and **Suffix File Name** at runtime. |
+| Property | Description | Assigned at runtime | Assigned from settings |
+| :--- | :--- | :--- | :--- |
+| Base File Name | The name of the asset with the file extension, but without the prefix or suffix. | | |
+| Is Shared By All Languages | Set to `true` if this asset is the same across all languages and can be shared.| | |
+| Prefix File Name | A string loaded from `AssetSettings` that will be added to the front of the **Base File Name** at runtime. | | X |
+| Suffix File Name | A string loaded from `AssetSettings` that will be inserted to the end of the **Base File Name**, but before the extension, at runtime. | | X |
+| File Name | The full file name combined from the **Prefix File Name**, **Base File Name**, and **Suffix File Name** at runtime. | X | |
 
 > [!CAUTION]
-> * If you don't include the file extension in the **Base File Name**, the asset won't be able to load.
+> If you don't include the file extension in the **Base File Name**, the asset won't be able to load.
 
 ## Using filename hashtags
 

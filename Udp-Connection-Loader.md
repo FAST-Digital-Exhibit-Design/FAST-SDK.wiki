@@ -1,4 +1,4 @@
-The `UdpConnectionLoader` component verifies and opens a UDP connection on a startup.
+The **`UdpConnectionLoader`** component verifies and opens a UDP connection on a startup.
 
 ![Screenshot of UdpConnectionLoader component in Inspector](images/UdpConnectionLoader-Inspector.png)
 
@@ -9,7 +9,7 @@ The `UdpConnectionLoader` component verifies and opens a UDP connection on a sta
 
 | Property | Description |
 | :--- | :--- |
-| Settings Index | The index of the `UdpConnectionSettings` to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.|
+| Settings Index | The index of the **`UdpConnectionSettings`** to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.|
 | Max Attempts | The number of times to try opening the UDP connection before failing. |
 
 ## See also
