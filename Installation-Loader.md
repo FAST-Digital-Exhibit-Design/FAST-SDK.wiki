@@ -25,7 +25,7 @@ where this activity is installed.
 ![Screenshot of Editor Install Directory right-click menu in Inspector](images/InstallationLoader-EditorInstallDirectory.png)
 
 When using the Unity Editor, an activity install directory must be provided 
-because the `InstallationLoader` tries to automatically determine all activity file directories. 
+because the **`InstallationLoader`** tries to automatically determine all activity file directories. 
 At runtime, `System.IO.Directory.GetCurrentDirectory()` can be used to get the directory where 
 the executable is running from. But from Play mode in the Editor, that current 
 directory is the root of the current Unity project. That's probably not where you've 

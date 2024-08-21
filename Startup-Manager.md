@@ -1,7 +1,7 @@
 The **`StartupManager`** component implements startup and loader management. 
-It runs through a list of `StartupLoaders` to load and initialize resources 
+It runs through a list of **`StartupLoaders`** to load and initialize resources 
 on startup. UnityEvents are triggered after each load for a progress update and 
-a final event is triggered when all `StartupLoaders` have loaded.
+a final event is triggered when all **`StartupLoaders`** have loaded.
 
 Since the **`StartupManager`** component is part of the **FAST Startup** scene 
 and the **Startup Prefab**, you shouldn't need to manually add this component. 
