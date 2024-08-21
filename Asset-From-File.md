@@ -4,6 +4,18 @@ in the `Application.assets` dictionary. This class will retrieve the
 asset by looking it up in the dictionary using `AssetFromFile.Load()` 
 and `AssetFromFile.fileName`.
 
+> [!NOTE]
+> Only one skin can be loaded at a time, but you can load multiple languages 
+> at once. Loading files at runtime, allows you to change the content skin 
+> for a template experience without any programming or rebuilding the executable.
+
+> [!TIP]
+> Use `AssetFromFile` to automatically switch the current language of an 
+> asset for you. When `Application.ChangeLanguage()`, `Application.ChangeLanguageByIndex()`, 
+> or `Application.ChangeLanguageByName()` is called, any `AssetFromFiles` 
+> that exist when the Activity scene loaded, will automattically be reloaded 
+> in the new language.
+
 Derive from this class to create your own customized assets that load from 
 the file system.
 

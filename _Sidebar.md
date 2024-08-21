@@ -1,10 +1,13 @@
-## [Getting Started](Home)
+# [FAST SDK Developer Guide](Home)
+
+## Getting Started
 * **[Installation](Installation)**
 * **[Key Concepts](Key-Concepts)**
 * **[File Structure](File-Structure)**
 * **[Hello World](Hello-World-Example)**
 
-## [Startup](startup)
+## Startup
+* **[Startup Process](Startup-Process)**
 * **[Startup Prefab](Startup-Prefab)**
 * **[Application](Application)**
 * **[Startup Manager](Startup-Manager)**
@@ -21,16 +24,6 @@
 * **[Loading Progress](Loading-Progress)**
 * **[White Screen Manager](White-Screen-Manager)**
 
-## [Assets](Assets)
-* **[Asset From File](Asset-From-File)**
-  * **[Audio Clip From File](Audio-Clip-From-File)**
-  * **[Audio Source From File](Audio-Source-From-File)**
-  * **[Image From File](Image-From-File)**
-  * **[Image Player From File](Image-Player-From-File)**
-  * **[Sprite From File](Sprite-From-File)**
-  * **[Texture From File](Texture-From-File)**
-  * **[Video Player From File](Video-Player-From-File)**
-
 ## Settings
 * **[Auto-Refresh Settings](Auto-Refresh-Settings)**
 * **[Config Settings](Config-Settings)**
@@ -46,24 +39,34 @@
 * **[Alignment Rect Transform Settings](Alignment-Rect-Transform-Settings)**
 * **[Marker Tracking Settings](Marker-Tracking-Settings)**
 
-## [Audio](Audio)
-* **[Audio Player](Audio-Player)**
-* **[Audio Clip Extensions](Audio-Clip-Extensions)**
+## Assets
+* **[Asset From File](Asset-From-File)**
+  * **[Audio Clip From File](Audio-Clip-From-File)**
+  * **[Audio Source From File](Audio-Source-From-File)**
+  * **[Image From File](Image-From-File)**
+  * **[Image Player From File](Image-Player-From-File)**
+  * **[Sprite From File](Sprite-From-File)**
+  * **[Texture From File](Texture-From-File)**
+  * **[Video Player From File](Video-Player-From-File)**
 
-## [GUI](GUI)
-* **[Image Player](Image-Player)**
-
-## [IO](IO)
+## IO
 * **[Key Binding](Key-Binding)**
 * **[Serial Connection](Serial-Connection)**
 * **[UDP Connection](UDP-Connection)**
 * **[Web Request](Web-Request)**
 
+## Audio
+* **[Audio Player](Audio-Player)**
+* **[Audio Clip Extensions](Audio-Clip-Extensions)**
+
+## GUI
+* **[Image Player](Image-Player)**
+
 ## Screen Management
 * **[Screen Template](Screen-Template)**
 * **[Screen Manager Template](Screen-Manager-Template)**
 
-## Transform Alignment
+## Alignment
 * **[Alignment Tool Prefab](Alignment-Tool-Prefab)**
 * **[Alignment Transform](Alignment-Transform)**
 * **[Alignment Rect Transform](Alignment-Rect-Transform)**
