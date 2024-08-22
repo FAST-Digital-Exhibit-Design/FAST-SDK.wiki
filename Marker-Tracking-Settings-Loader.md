@@ -1,11 +1,11 @@
-The **`MarkerTrackingSettingsLoader`** component loads the **`MarkerTrackingSettings`** from the current skin folder where this activity is installed on startup.
+The **`MarkerTrackingSettingsLoader`** component loads the [**`MarkerTrackingSettings`**](Marker-Tracking-Settings) from the current skin folder where this activity is installed on startup.
 
 ![Screenshot of MarkerTrackingSettingsLoader component in Inspector](images/MarkerTrackingSettingsLoader-Inspector.png)
 
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 ## See also
 

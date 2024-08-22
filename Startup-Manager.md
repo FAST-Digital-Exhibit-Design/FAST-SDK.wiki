@@ -1,7 +1,7 @@
 The **`StartupManager`** component implements startup and loader management. 
-It runs through a list of **`StartupLoaders`** to load and initialize resources 
+It runs through a list of [**`StartupLoaders`**](Startup-Loader) to load and initialize resources 
 on startup. UnityEvents are triggered after each load for a progress update and 
-a final event is triggered when all **`StartupLoaders`** have loaded.
+a final event is triggered when all [**`StartupLoaders`**](Startup-Loader) have loaded.
 
 Since the **`StartupManager`** component is part of the **FAST Startup** scene 
 and the **Startup Prefab**, you shouldn't need to manually add this component. 
@@ -16,9 +16,9 @@ On the other hand, if you want to trigger another callback on the **Loading Even
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Loading Event | Calls the function(s) subscribed to this `UnityEvent` when a **`StartupLoader`** is done loading. This is preconfigured to update the loading progress bar. | | |
-| Success Event | Calls the function(s) subscribed to this `UnityEvent` when all **`StartupLoaders`** are done loading. This is preconfigured to turn off the loading screen and turn on a a white screen saver (to help reduce display burn-in).| | |
-| Startup Loaders | The list of **`StartupLoaders`** to load. | X | |
+| Loading Event | Calls the function(s) subscribed to this `UnityEvent` when a [**`StartupLoader`**](Startup-Loader) is done loading. This is preconfigured to update the loading progress bar. | | |
+| Success Event | Calls the function(s) subscribed to this `UnityEvent` when all [**`StartupLoaders`**](Startup-Loader) are done loading. This is preconfigured to turn off the loading screen and turn on a a white screen saver (to help reduce display burn-in).| | |
+| Startup Loaders | The list of [**`StartupLoaders`**](Startup-Loader) to load. | X | |
 
 ## See also
 

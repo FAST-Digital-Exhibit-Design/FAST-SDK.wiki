@@ -1,14 +1,14 @@
 The **`AssetsLoader`** component loads image, video, and audio assets from 
 the Assets folder where this activity is installed on startup. The assets 
-for the current skin and available languages specified in the **`AssetSettings`** 
-are loaded into **`Application.assets`**.
+for the current skin and available languages specified in the [**`AssetSettings`**](Asset-Settings) 
+are loaded into [**`Application`**](Application)**`.assets`**.
 
 ![Screenshot of AssetsLoader component in Inspector](images/AssetsLoader-Inspector.png)
 
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 The following properties are automatically filled in at runtime:
 

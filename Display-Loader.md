@@ -6,7 +6,7 @@ and activates them if more than one is required.
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |

@@ -5,13 +5,13 @@ The **`WebRequestLoader`** component verifies and opens a web server connection 
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Id | A unique name to identify this **`WebRequest`**. | | X |
-| Settings Index | The index of the **`WebRequestSettings`** to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.| | |
-| Uri | The target URI for the **`WebRequest`** to communicate with. | | X |
+| Id | A unique name to identify this [**`WebRequest`**](Web-Request). | | X |
+| Settings Index | The index of the [**`WebRequestSettings`**](Web-Request-Settings) to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.| | |
+| Uri | The target URI for the [**`WebRequest`**](Web-Request) to communicate with. | | X |
 | Max Attempts | The number of times to try connecting to the web server before failing. | | |
 
 

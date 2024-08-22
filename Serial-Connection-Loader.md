@@ -5,11 +5,11 @@ The **`SerialConnectionLoader`** component verifies and opens a serial port conn
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 | Property | Description |
 | :--- | :--- |
-| Settings Index | The index of the **`SerialConnectionSettings`** to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.|
+| Settings Index | The index of the [**`SerialConnectionSettings`**](Serial-Connection-Settings) to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.|
 | Max Attempts | The number of times the specified COM port will be tried before searching for another connected COM port. Also, the number of times that the COM port found in the search will be tried before failing. |
 | Search Method | The search method that will be used if connecting to the specified COM port fails. |
 | └ None  | Other ports won't be searched. |

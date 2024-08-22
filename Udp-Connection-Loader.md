@@ -5,11 +5,11 @@ The **`UdpConnectionLoader`** component verifies and opens a UDP connection on a
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 | Property | Description |
 | :--- | :--- |
-| Settings Index | The index of the **`UdpConnectionSettings`** to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.|
+| Settings Index | The index of the [**`UdpConnectionSettings`**](Udp-Connection-Settings) to use in the activity settings. Set to `-1` if you aren't loading settings from the activity settings and are just using Inspector values.|
 | Max Attempts | The number of times to try opening the UDP connection before failing. |
 
 ## See also

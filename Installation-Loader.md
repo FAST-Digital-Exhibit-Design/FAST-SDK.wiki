@@ -5,8 +5,12 @@ where this activity is installed.
 
 ## Properties
 
+> [!CAUTION]
+> If you don't set the **Editor Install Directory** correctly, the startup process 
+> will fail in the Editor with errors about not being able to find files and folders.
+
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
@@ -15,10 +19,6 @@ where this activity is installed.
 | Application Directory | The path to the Application folder where this activity is installed. | X | |
 | Assets Directory | The path to the Assets folder where this activity is installed. | X | |
 | Logs Directory | The path to the Logs folder where this activity is installed. | X | |
-
-> [!CAUTION]
-> If you don't set the **Editor Install Directory** correctly, the startup process 
-> will fail in the Editor with errors about not being able to find files and folders.
 
 ## Setting the Editor Install Directory
 

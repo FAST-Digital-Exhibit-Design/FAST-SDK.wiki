@@ -1,25 +1,25 @@
 The **`SettingsLoader`** component loads the activity configuration and settings 
 XML files on startup.
 
-If the configuration file doesn't exist, it will be written to the **`Application.activityDirectory`**. 
-And if the settings file doesn't exist, it will be written to the **`Application.assetsDirectory`**.
+If the configuration file doesn't exist, it will be written to the [**`Application`**](Application)**`.activityDirectory`**. 
+And if the settings file doesn't exist, it will be written to the [**`Application`**](Application)**`.assetsDirectory`**.
 
 ![Screenshot of SettingsLoader component in Inspector](images/SettingsLoader-Inspector.png)
 
 ## Properties
 
+> [!CAUTION]
+> You must assign the **Settings Script** with your own activity settings script that derives from 
+> [**`BaseSettings`**](Base-Settings).
+
 > [!NOTE]
-> Properties not listed here are inherited from [Startup Loader](Startup-Loader)
+> Properties not listed here are inherited from [**`StartupLoader`**](Startup-Loader)
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Settings Script | The script (as an asset) that derives from `BaseSettings` to define the settings for this activity. | | |
+| Settings Script | The script (as an asset) that derives from [**`BaseSettings`**](Base-Settings) to define the settings for this activity. | | |
 | Config Settings | The configuration settings loaded at runtime. The skin is specified here and used to load the correct activity settings. | | X |
 | └ Skin | The name of the skin to load. | | X |
-
-> [!CAUTION]
-> You must assign the **Settings Script** with your own activity settings script that derives from 
-> **`BaseSettings`**.
 
 ### How to create a Settings Script
 
