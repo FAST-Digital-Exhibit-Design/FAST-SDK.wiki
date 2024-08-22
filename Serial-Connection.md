@@ -8,7 +8,7 @@ a serial port. Receiving data is threaded for high-performance.
 
 ## Properties
 
-Properties loaded from settings use **`SerialConnectionSettings`**, if they 
+Properties loaded from settings use [**`SerialConnectionSettings`**](Serial-Connection-Settings), if they 
 are defined. Otherwise the Inspector values are used.
 
 | Property | Description | Assigned at runtime | Assigned from settings |

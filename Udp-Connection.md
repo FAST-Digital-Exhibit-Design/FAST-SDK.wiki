@@ -5,7 +5,7 @@ Datagram Protocol (UDP). Receiving data is threaded for high-performance.
 
 ## Properties
 
-Properties loaded from settings use **`UdpConnectionSettings`**, if they 
+Properties loaded from settings use [**`UdpConnectionSettings`**](Udp-Connection-Settings), if they 
 are defined. Otherwise the Inspector values are used.
 
 | Property | Description | Assigned at runtime | Assigned from settings |

@@ -3,7 +3,7 @@ The **`WebRequest`** class provides provides the same functionality as
 
 ## Properties
 
-Properties loaded from settings use **`WebRequestSettings`**, if they 
+Properties loaded from settings use [**`WebRequestSettings`**](Web-Request-Settings), if they 
 are defined. Otherwise the Inspector values are used.
 
 | Property | Description | Assigned at runtime | Assigned from settings |
