@@ -21,7 +21,7 @@ And if the settings file doesn't exist, it will be written to the [**`Applicatio
 | Config Settings | The configuration settings loaded at runtime. The skin is specified here and used to load the correct activity settings. | | X |
 | └ Skin | The name of the skin to load. | | X |
 
-### How to create a Settings Script
+## How to create a Settings Script
 
 1. In Unity, create a new **C# Script** and give it a name that makes sense to you. 
 For example, you could call it `ActivitySettings.cs`.

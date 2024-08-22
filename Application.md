@@ -10,7 +10,7 @@ Just be sure to verify that the properties are configured as desired.
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Singleton](Singleton)
+> Properties not listed here are inherited from [**`Singleton`**](Singleton)
 
 | Property | Description |
 | :--- | :--- |
