@@ -1,4 +1,4 @@
-The **`DisplaySettings`** is a data structure to store **`DisplayLoader`** settings.
+The **`DisplaySettings`** is a data structure to store [**`DisplayLoader`**](Display-Loader) settings.
 
 > [!Note]
 > This data structure is used in the activity settings class that derives from [**`BaseSettings`**](Base-Settings). 
