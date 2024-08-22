@@ -1,9 +1,9 @@
 The **`ImagePlayerFromFile`** is a class to help use an image sequence asset 
 loaded from the file system for the current skin in multiple languages. 
-The image sequence asset is automatically assigned to an `ImagePlayer.sprites`.
+The image sequence asset is automatically assigned to an [**`ImagePlayer`**](Image-Player)**`.sprites`**.
 
 > [!NOTE]
-> This script requires an `Image` and **`ImagePlayer`** component, which will be added 
+> This script requires an `Image` and [**`ImagePlayer`**](Image-Player) component, which will be added 
 if they don't exist on the `GameObject`.
 
 ![Screenshot of ImagePlayerFromFile component in Inspector](images/ImagePlayerFromFile-Inspector.png)
@@ -11,7 +11,7 @@ if they don't exist on the `GameObject`.
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Asset From File](Asset-From-File)
+> Properties not listed here are inherited from [**`AssetFromFile`**](Asset-From-File)
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |

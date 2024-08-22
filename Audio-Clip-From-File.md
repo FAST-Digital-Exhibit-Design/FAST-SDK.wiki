@@ -6,11 +6,11 @@ file system for the current skin in multiple languages.
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Asset From File](Asset-From-File)
+> Properties not listed here are inherited from [**`AssetFromFile`**](Asset-From-File)
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Audio Clip | The Audio Clip that the audio asset is loaded into. | X | |
+| Audio Clip | The `AudioClip` that the audio asset is loaded into. | X | |
 
 ## See also
 

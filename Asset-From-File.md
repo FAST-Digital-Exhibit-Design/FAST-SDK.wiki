@@ -1,6 +1,6 @@
 The **`AssetFromFile`** is a base class to help use an asset loaded from the 
 file system for the current skin in multiple languages. Assets are stored 
-in the **`Application.assets`** dictionary. This class will retrieve the 
+in the [**`Application`**](Application)**`.assets`** dictionary. This class will retrieve the 
 asset by looking it up in the dictionary using **`AssetFromFile.Load()`** 
 and **`AssetFromFile.fileName`**.
 
@@ -11,8 +11,8 @@ and **`AssetFromFile.fileName`**.
 
 > [!TIP]
 > Use **`AssetFromFile`** to automatically switch the current language of an 
-> asset for you. When **`Application.ChangeLanguage()`**, **`Application.ChangeLanguageByIndex()`**, 
-> or **`Application.ChangeLanguageByName()`** is called, any **`AssetFromFiles`** 
+> asset for you. When **`Application.ChangeLanguage()`**, [**`Application`**](Application)**`.ChangeLanguageByIndex()`**, 
+> or [**`Application`**](Application)**`.ChangeLanguageByName()`** is called, any **`AssetFromFiles`** 
 > that exist when the Activity scene loaded, will automattically be reloaded 
 > in the new language.
 
@@ -51,29 +51,29 @@ public class CustomAssetFromFile : AssetFromFile
 
 ## Properties
 
+> [!CAUTION]
+> If you don't include the file extension in the **`AssetFromFile.baseFileName`**, the asset won't be able to load.
+
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Base File Name | The name of the asset with the file extension, but without the prefix or suffix. | | |
 | Is Shared By All Languages | Set to `true` if this asset is the same across all languages and can be shared.| | |
-| Prefix File Name | A string loaded from `AssetSettings` that will be added to the front of the **Base File Name** at runtime. | | X |
-| Suffix File Name | A string loaded from `AssetSettings` that will be inserted to the end of the **Base File Name**, but before the extension, at runtime. | | X |
-| File Name | The full file name combined from the **Prefix File Name**, **Base File Name**, and **Suffix File Name** at runtime. | X | |
-
-> [!CAUTION]
-> If you don't include the file extension in the **Base File Name**, the asset won't be able to load.
+| Prefix File Name | A string loaded from [**`AssetSettings`**](Asset-Settings) that will be added to the front of the **`AssetFromFile.baseFileName`** at runtime. | | X |
+| Suffix File Name | A string loaded from [**`AssetSettings`**](Asset-Settings) that will be inserted to the end of the **`AssetFromFile.baseFileName`**, but before the extension, at runtime. | | X |
+| File Name | The full file name combined from the **`AssetFromFile.prefixFileName`**, **`AssetFromFile.baseFileName`**, and **`AssetFromFile.suffixFileName`** at runtime. | X | |
 
 ## Using filename hashtags
 
-If you use the following designated hashtags in the **`AssetSettings.prefixFileName`** 
-or **`AssetSettings.suffixFileName`**, they will automatically be replaced 
+If you use the following designated hashtags in the [**`AssetSettings`**](Asset-Settings)**`.prefixFileName`** 
+or [**`AssetSettings`**](Asset-Settings)**`.suffixFileName`**, they will automatically be replaced 
 with the correct `string` at runtime. This can be convenient for using a 
 consistent file naming convention.
 
 | Hashtag | Description |
 | :--- | :--- |
-| #Language | Use this `string` to be replaced with the **`Application.language`** at runtime. |
+| #Language | Use this `string` to be replaced with the [**`Application`**](Application)**`.language`** at runtime. |
 | #ProductName | Use this `string` to be replaced with the `UnityEngine.Application.productName` at runtime. |
-| #Skin | Use this `string` to be replaced with the **`Application.skin`** at runtime. |
+| #Skin | Use this `string` to be replaced with the [**`Application`**](Application)**`.skin`** at runtime. |
 
 ## See also
 
