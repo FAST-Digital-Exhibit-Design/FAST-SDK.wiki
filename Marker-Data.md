@@ -1,7 +1,7 @@
 The **`MarkerData`** is a data structure to store marker tracking data.
 
 > [!Note]
-> This data structure is used in **`MarkerTrackingSystem`** and the **`MarkerTool`** derived classes. 
+> This data structure is used in [**`MarkerTrackingSystem`**](Marker-Tracking-System) and the [**`MarkerTool`**](Marker-Tool) derived classes. 
 
 ![Screenshot of MarkerData component in Inspector](images/MarkerData-Inspector.png)
 
@@ -19,8 +19,8 @@ The **`MarkerData`** is a data structure to store marker tracking data.
 | Raw Size | The raw diameter of the marker position before it has been filtered/smoothed. This value is normalized `[0, 1]` where `1` is the area (width * height) of the tracking area. | X | |
 | Time Received | The timestamp of when the marker data was recieved, measured is seconds since the beginning of the application. | X | |
 | Tracking State | The tracking state of the marker, such as **`Tracked`**, **`Inferred`**, or **`NotTracked`**. | X | |
-| └ Not Tracked | The marker is not tracked and hasn't been tracked for more than the **`MarkerTrackingSystem.trackingTimeout`** period. | X | |
-| └ Inferred | The marker is not tracked, but it is probably temporary occlusion and the last known tracking data will be provided. The state is considered temporary occlusion because the marker was last tracked less than the **`MarkerTrackingSystem.trackingTimeout`** period. | X | |
+| └ Not Tracked | The marker is not tracked and hasn't been tracked for more than the [**`MarkerTrackingSystem`**](Marker-Tracking-System)**`.trackingTimeout`** period. | X | |
+| └ Inferred | The marker is not tracked, but it is probably temporary occlusion and the last known tracking data will be provided. The state is considered temporary occlusion because the marker was last tracked less than the [**`MarkerTrackingSystem`**](Marker-Tracking-System)**`.trackingTimeout`** period. | X | |
 | └ Tracked | The marker is tracked. | X | |
 
 ## See also

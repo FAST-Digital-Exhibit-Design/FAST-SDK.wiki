@@ -10,7 +10,7 @@ tool with default attributes and assignments.
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [MarkerTool](Marker-Tool)
+> Properties not listed here are inherited from [**`MarkerTool`**](Marker-Tool)
 
 | Property | Description |
 | :--- | :--- |
@@ -32,7 +32,7 @@ it into your scene hierarchy.
 
 > [!IMPORTANT]
 > When using the **Marker Window Prefab**, you still need to assign 
-> the **`MarkerTool.trackingSystem`** property.
+> the [**`MarkerTool`**](Marker-Tool)**`.trackingSystem`** property.
 
 | Game Object | Description |
 | :--- | :--- |

@@ -37,7 +37,7 @@ public class CustomMarkerTool : MarkerTool
 | Is Draw Tool | Set to `true` if the tool should be visualized. | | |
 | Is Tracked | Returns `true` when enough of the markers that compose the tool are tracked for the tool to function. | X | |
 | Marker Ids | The IDs of the markers to use for this tool. | | |
-| Tracking System | The **`MarkerTrackingSystem`** providing the marker data for this tool. | | |
+| Tracking System | The [**`MarkerTrackingSystem`**](Marker-Tracking-System) providing the marker data for this tool. | | |
 | Canvas Group | The `CanvasGroup` to control the visualization of this tool. This is primarily used to turn the visualization on/off, but you could also control the transparency using `CanvasGroup.alpha`. | | |
 
 <!-- TODO: Add info about how to create a custom tool where the transform 
