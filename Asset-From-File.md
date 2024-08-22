@@ -11,7 +11,7 @@ and **`AssetFromFile.fileName`**.
 
 > [!TIP]
 > Use **`AssetFromFile`** to automatically switch the current language of an 
-> asset for you. When **`Application.ChangeLanguage()`**, [**`Application`**](Application)**`.ChangeLanguageByIndex()`**, 
+> asset for you. When [**`Application`**](Application)**`.ChangeLanguage()`**, [**`Application`**](Application)**`.ChangeLanguageByIndex()`**, 
 > or [**`Application`**](Application)**`.ChangeLanguageByName()`** is called, any **`AssetFromFiles`** 
 > that exist when the Activity scene loaded, will automattically be reloaded 
 > in the new language.
