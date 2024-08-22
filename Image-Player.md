@@ -24,7 +24,7 @@ doesn't exist on the `GameObject`.
 | Total Time | The duration of the image sequence in seconds. Depends on the **`ImagePlayer.frameCount`** and **`ImagePlayer.frameTime`**. | X | |
 | Is Playing | Indicates the image squence is playing if `true`. | X | |
 | Is Paused | Indicates the image squence is paused if `true`. | X | |
-| Sprites | The `Sprites` that the image sequence is loaded into. Use **`ImagePlayerFromFile`** to load these `Sprites` at automatically runtime. | X | |
+| Sprites | The `Sprites` that the image sequence is loaded into. Use [**`ImagePlayerFromFile`**](Image-Player-From-File) to load these `Sprites` at automatically runtime. | X | |
 
 
 ## See also

@@ -7,7 +7,7 @@ to determine if an activity is idle or being used by a visitor.
 ## Properties
 
 > [!NOTE]
-> Properties not listed here are inherited from [Event Timer](Event-Timer)
+> Properties not listed here are inherited from [**`EventTimer`**](Event-Timer)
 
 | Property | Description |
 | :--- | :--- |

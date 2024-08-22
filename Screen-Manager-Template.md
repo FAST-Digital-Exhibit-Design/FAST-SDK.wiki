@@ -4,7 +4,7 @@ language. Inherit from this class to define a screen manager class with
 modified or additional functionality specific to your activity.
 
 > [!WARNING]
-> You must create your own base screen class that derives from **`ScreenTemplate`** 
+> You must create your own base screen class that derives from [**`ScreenTemplate`**](Screen-Template) 
 before you can create a screen manager class that derives from **`ScreenManagerTemplate`**. 
 
 Derive from this "template" base class to create a screen manager.
@@ -29,7 +29,7 @@ public class CustomScreenManager : ScreenManagerTemplate<CustomBaseScreen>
 | :--- | :--- |
 | Audio Player | A reference to a [**`AudioPlayer`**](Audio-Player) that will be used for playback of sequential audio that isn't specific to any screen. |
 | Current Screen Name | The name of the current, active screen state. |
-| Screens List | A list of all the screen states as **`ScreenTemplates`**. |
+| Screens List | A list of all the screen states as [**`ScreenTemplates`**](Screen-Template) . |
 
 <!-- TODO: Consider making this just a link in "See also section" --->
 ## Creating a screen manager example
