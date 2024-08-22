@@ -1,18 +1,18 @@
-The **`WebRequestSettings`** is a data structure to store **`WebRequest`** 
-and **`WebRequestLoader`** settings.
+The **`WebRequestSettings`** is a data structure to store [**`WebRequest`**](Web-Request) 
+and [**`WebRequestLoader`**](Web-Request-Loader) settings.
 
 > [!Note]
-> This data structure is used in the activity settings class that derives from **`BaseSettings`**. 
+> This data structure is used in the activity settings class that derives from [**`BaseSettings`**](Base-Settings). 
 
 ## Properties
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Id | A unique name to identify this **`WebRequest`**. | | X |
-| Uri | The target URI for the **`WebRequest`** to communicate with. | | X |
-| Prefix Error Message | A message that will be added before the **`LoadingProgress`** error message at runtime. | | X |
-| Replacement Error Message | A message that will replace the **`LoadingProgress`** error message at runtime. | | X |
-| Suffix Error Message | A message that will be added after the **`LoadingProgress`** error message at runtime. | | X |
+| Id | A unique name to identify this [**`WebRequest`**](Web-Request). | | X |
+| Uri | The target URI for the [**`WebRequest`**](Web-Request) to communicate with. | | X |
+| Prefix Error Message | A message that will be added before the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
+| Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
+| Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
 
 ## Example XML file

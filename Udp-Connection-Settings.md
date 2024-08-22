@@ -1,21 +1,21 @@
-The **`UdpConnectionSettings`** is a data structure to store **`UdpConnection`** 
-and **`UdpConnectionLoader`** settings.
+The **`UdpConnectionSettings`** is a data structure to store [**`UdpConnection`**](Udp-Connection) 
+and [**`UdpConnectionLoader`**](Udp-Connection-Loader) settings.
 
 > [!Note]
-> This data structure is used in the activity settings class that derives from **`BaseSettings`**. 
+> This data structure is used in the activity settings class that derives from [**`BaseSettings`**](Base-Settings).  
 
 ## Properties
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Id | A unique name to identify this **`UdpConnection`**. | | X |
-| Local Receive Port | The local port to recieve data from for this **`UdpConnection`**. | | X |
-| Local Send Port | The local port to send data from for this **`UdpConnection`**. | | X |
-| Remote Ip Address | The remote IP address to communicate with for this **`UdpConnection`**. | | X |
-| Remote Port | The remote port to send data to for this **`UdpConnection`**. | | X |
-| Prefix Error Message | A message that will be added before the **`LoadingProgress`** error message at runtime. | | X |
-| Replacement Error Message | A message that will replace the **`LoadingProgress`** error message at runtime. | | X |
-| Suffix Error Message | A message that will be added after the **`LoadingProgress`** error message at runtime. | | X |
+| Id | A unique name to identify this [**`UdpConnection`**](Udp-Connection). | | X |
+| Local Receive Port | The local port to recieve data from for this [**`UdpConnection`**](Udp-Connection). | | X |
+| Local Send Port | The local port to send data from for this [**`UdpConnection`**](Udp-Connection). | | X |
+| Remote Ip Address | The remote IP address to communicate with for this [**`UdpConnection`**](Udp-Connection). | | X |
+| Remote Port | The remote port to send data to for this [**`UdpConnection`**](Udp-Connection). | | X |
+| Prefix Error Message | A message that will be added before the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
+| Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
+| Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
 
 ## Example XML file

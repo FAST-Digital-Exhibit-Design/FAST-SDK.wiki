@@ -1,4 +1,4 @@
-The **`MarkerTrackingSettings`** is a data structure to store **`MarkerTrackingSystem`** settings.
+The **`MarkerTrackingSettings`** is a data structure to store [**`MarkerTrackingSystem`**](Marker-Tracking-System) settings.
 
 > [!WARNING]
 > You also must have a ***skinName*-MarkerTracking-settings.xml** file in 
@@ -10,7 +10,7 @@ The **`MarkerTrackingSettings`** is a data structure to store **`MarkerTrackingS
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Udp Connection Id | The name of the **`UdpConnection`** with marker tracking data. | | X |
+| Udp Connection Id | The name of the [**`UdpConnection`**](Udp-Connection) with marker tracking data. | | X |
 | Max Num Markers | The maximum number of markers that this marker tracking system can track. This value can be found in the Computer Vision app. | | X |
 
 ## Example XML file

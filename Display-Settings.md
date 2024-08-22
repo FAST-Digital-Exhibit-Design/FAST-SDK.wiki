@@ -1,7 +1,7 @@
 The **`DisplaySettings`** is a data structure to store **`DisplayLoader`** settings.
 
 > [!Note]
-> This data structure is used in the activity settings class that derives from **`BaseSettings`**. 
+> This data structure is used in the activity settings class that derives from [**`BaseSettings`**](Base-Settings). 
 
 ## Properties
 
@@ -9,9 +9,9 @@ The **`DisplaySettings`** is a data structure to store **`DisplayLoader`** setti
 | :--- | :--- | :--- | :--- |
 | Number Of Displays | The number of displays required to run the activity. | | X |
 | Number Of Logs | The number of logs to save before overwriting the oldest one. | | X |
-| Prefix Error Message | A message that will be added before the **`LoadingProgress`** error message at runtime. | | X |
-| Replacement Error Message | A message that will replace the **`LoadingProgress`** error message at runtime. | | X |
-| Suffix Error Message | A message that will be added after the **`LoadingProgress`** error message at runtime. | | X |
+| Prefix Error Message | A message that will be added before the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
+| Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
+| Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
 
 ## Example XML file

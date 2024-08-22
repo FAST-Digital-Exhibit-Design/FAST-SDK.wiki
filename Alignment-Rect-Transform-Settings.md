@@ -1,7 +1,7 @@
-The **`AlignmentRectTransformSettings`** is a data structure to store **`AlignmentRectTransform`** settings.
+The **`AlignmentRectTransformSettings`** is a data structure to store [**`AlignmentRectTransform`**](Alignment-Rect-Transform) settings.
 
 > [!Note]
-> This data structure is used in the activity settings class that derives from **`BaseSettings`**. 
+> This data structure is used in the activity settings class that derives from [**`BaseSettings`**](Base-Settings).
 
 ## Properties
 
@@ -10,7 +10,7 @@ The **`AlignmentRectTransformSettings`** is a data structure to store **`Alignme
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Size (x, y) | The size of the **`AlignmentRectTransform`**. | | X |
+| Size (x, y) | The size of the [**`AlignmentRectTransform`**](Alignment-Rect-Transform). | | X |
 
 ## Example XML file
 

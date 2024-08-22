@@ -1,7 +1,7 @@
-The **`WhiteScreenSettings`** is a data structure to store **`WhiteScreenManager`** settings.
+The **`WhiteScreenSettings`** is a data structure to store [**`WhiteScreenManager`**](White-Screen-Manager) settings.
 
 > [!Note]
-> This data structure is used in the activity settings class that derives from **`BaseSettings`**. 
+> This data structure is used in the activity settings class that derives from [**`BaseSettings`**](Base-Settings).  
 
 ## Properties
 

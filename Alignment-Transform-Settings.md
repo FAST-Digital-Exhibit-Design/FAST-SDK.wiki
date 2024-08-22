@@ -1,16 +1,16 @@
-The **`AlignmentTransformSettings`** is a data structure to store **`AlignmentTransform`** settings.
+The **`AlignmentTransformSettings`** is a data structure to store [**`AlignmentTransform`**](Alignment-Transform) settings.
 
 > [!Note]
-> This data structure is used in the activity settings class that derives from **`BaseSettings`**. 
+> This data structure is used in the activity settings class that derives from [**`BaseSettings`**](Base-Settings).
 
 ## Properties
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Name | The name of the **`AlignmentTransform`**.| | X |
-| Position (x, y, z) | The position of the **`AlignmentTransform`**. | | X |
-| Rotation (z) | The Z-axis rotation of the **`AlignmentTransform`**. | | X |
-| Scale (xyz) | The scale of the **`AlignmentTransform`**. | | X |
+| Name | The name of the [**`AlignmentTransform`**](Alignment-Transform).| | X |
+| Position (x, y, z) | The position of the [**`AlignmentTransform`**](Alignment-Transform). | | X |
+| Rotation (z) | The Z-axis rotation of the [**`AlignmentTransform`**](Alignment-Transform). | | X |
+| Scale (xyz) | The scale of the [**`AlignmentTransform`**](Alignment-Transform). | | X |
 
 
 ## Example XML file

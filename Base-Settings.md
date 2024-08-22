@@ -26,15 +26,15 @@ public class ActivitySettings : BaseSettings
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Activity Id | A unique name for the activity. Consider enumerating the name if there are multiple instances of the same activity. For example, "Activity1" or "Activity2". | | X |
+| Activity Id | A unique name for the activity. Consider enumerating the name if there are multiple instances of the same activity. For example, `Activity1` or `Activity2`. | | X |
 | Log Settings | The [**`LogSettings`**](Log-Settings) for the activity. | | X |
 | Asset Settings | The [**`AssetSettings`**](Asset-Settings) for the activity. | | X |
 | Display Settings | The [**`DisplaySettings`**](Display-Settings) for the activity. | | X |
 | White Screen Settings | The [**`WhiteScreenSettings`**](White-Screen-Settings) for the activity. | | X |
-| Web Request Settings | The list of [**`WebRequestSettings`**](Web-Request-Settings) for each **`WebRequest`** in the activity. | | X |
-| Udp Connection Settings | The list of [**`UdpConnectionSettings`**](Udp-Connection-Settings) for each **`UdpConnection`** in the activity. | | X |
-| Serial Connection Settings | The list of [**`SerialConnectionSettings`**](Serial-Connection-Settings) for each **`SerialConnection`** in the activity. | | X |
-| Alignment Settings | The list of [**`AlignmentTransformSettings`**](Alignment-Transform-Settings) and [**`AlignmentRectTransformSettings`**](Alignment-Rect-Transform-Settings) for each **`AlignmentTransform`** and **`AlignmentRectTransform`** in the activity. | | X |
+| Web Request Settings | The list of [**`WebRequestSettings`**](Web-Request-Settings) for each [**`WebRequest`**](Web-Request) in the activity. | | X |
+| Udp Connection Settings | The list of [**`UdpConnectionSettings`**](Udp-Connection-Settings) for each [**`UdpConnection`**](Udp-Connection) in the activity. | | X |
+| Serial Connection Settings | The list of [**`SerialConnectionSettings`**](Serial-Connection-Settings) for each [**`SerialConnection`**](Serial-Connection) in the activity. | | X |
+| Alignment Settings | The list of [**`AlignmentTransformSettings`**](Alignment-Transform-Settings) and [**`AlignmentRectTransformSettings`**](Alignment-Rect-Transform-Settings) for each [**`AlignmentTransform`**](Alignment-Transform) and [**`AlignmentRectTransform`**](Alignment-Rect-Transform) in the activity. | | X |
 
 ## Example XML file
 
