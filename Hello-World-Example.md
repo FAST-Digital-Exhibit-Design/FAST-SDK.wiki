@@ -7,6 +7,8 @@ startup process.
 * Follow the [Installation](installation) instructions to add the FAST SDK 
 and its dependencies to your project
 
+![Screenshot of New Project creation screen in Unity Hub](images/HelloWorldExample-NewProject.png)
+
 ## Procedure
 
 ### 1. Create the Activity scene:
@@ -26,7 +28,9 @@ then select the **Create** button.
 * Save the scene by navaigating Unity's main menu and selecting 
 **File > Save As**. Name it however you want.
 
-    **OR**
+  ![Screenshot of New Scene creation screen in Unity](images/HelloWorldExample-CreateScene.png)
+
+  **OR**
 
 * Manually copy an example Startup scene by navigating to Unity's 
 **Project** window and opening the following path **Packages > FAST SDK > Assets > Scenes**.
@@ -35,6 +39,8 @@ then select the **Create** button.
 project's **Assets** folder to copy it.
 
 * Right-click on your copy of the Startup scene to rename it however you want.
+
+  ![Screenshot of FAST Startup scene screen in Project window](images/HelloWorldExample-CopyScene.png)
 
 ### 3. Assign scene loading order:
 
@@ -51,6 +57,8 @@ is index `1`.
 
 * Close the **Build Settings** window when you are finished.
 
+  ![Screenshot of the Scenes In Build in the Build Settings window](images/HelloWorldExample-AssignScenes.png)
+
 ### 4. Auto-load the Startup when entering Editor play mode:
 
 * Navigate to Unity's main menu and select **FAST > Auto-Load Start Scene on Play (Scene 0)** 
@@ -65,10 +73,14 @@ compiled build.
 **Assets** folder, and select **Show in Explorer** to open an 
 Explorer window of your Unity project.
 
+  ![Screenshot of Unity project file structure](images/HelloWorldExample-CreateFileStructure-1.png)
+
 * In the root, add a new folder called `Build`.
 
 * Within the **Build** folder create folders for `Application`, 
 `Assets`, and `Logs`.
+
+  ![Screenshot of Build folder file structure](images/HelloWorldExample-CreateFileStructure-2.png)
 
 * Also within the **Build** folder create a `config.xml` file and 
 fill it in as follows:
@@ -90,6 +102,8 @@ for the skin assets called `HelloWorld`.
 called `EN` and a folder for non-language assets called `Shared`, 
 which is a special folder name for assets that will be loaded for 
 all languages.
+
+  ![Screenshot of Build folder file structure](images/HelloWorldExample-CreateFileStructure-3.png)
 
 * Also within the **HelloWorld** folder create a `HelloWorld-settings.xml` 
 file and fill it in as follows:
@@ -166,7 +180,9 @@ this class definition to load/save custom settings.
 property on the **Installation Loader** Component and verify that it says 
 `Build` to match the root folder name of our FAST file structure. If not, 
 you can type it in.
-    
+
+    ![Screenshot of InstallationLoader in Hierarchy and Inspector](images/HelloWorldExample-ConfigureInstallationLoader.png)
+
 > [!TIP]
 > You can right-click on the property name to choose **Select Directory as Relative Path** 
 or **Select Directory as Absolute Path** to open a File Explorer window 
@@ -177,6 +193,8 @@ that lets you select a folder to use.
 * From the **Project** window, drag and drop the **ActivitiySettings.cs** script 
 into the **Settings Script** property on the **Activity Settings** Component 
 in the **Inspector** window.
+
+  ![Screenshot of SettingsLoader in Hierarchy and Inspector](images/HelloWorldExample-ConfigureSettingsLoader.png)
 
 * Ignore the **DisplayLoader (Required)** and  **AssetsLoader (Required)** 
 Game Objects for now. Their default properties should be correct.
@@ -231,3 +249,5 @@ Doing so will cause all the startup paths to be incorrect and the application wo
 * When the build is finished, a File Explorer window to the **Application** 
 folder should open. Double-click on the executable to run it and confirm 
 the build works correctly.
+
+  ![Screenshot of executable in the Build/Application folder](images/HelloWorldExample-TestBuild.png)

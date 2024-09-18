@@ -17,6 +17,27 @@ doesn't exist on the `GameObject`.
 | :--- | :--- | :--- | :--- |
 | Video Player | The `VideoPlayer` component that the video asset is loaded into. If no `VideoPlayer` is assigned in the Inspector, it will be retrieved at runtime during `Awake()`. | X | |
 
+## Supported video formats
+
+> [!IMPORTANT]
+> H.264 is the optimal supported video codec for most platforms. It offers the best cross-platform compatibility, but the Linux Editor doesn’t support this codec. For Linux, the optimal encoding is a .webm container using VP8 for video tracks and Vorbis for audio.
+
+| Extension	| Windows |	macOS | Linux |
+| :--- | :--- | :--- | :--- |
+| .asf	| ✓ | | |
+| .avi	| ✓ | | |
+| .dv	| ✓ | ✓ | |	
+| .m4v	| ✓ | ✓ | |
+| .mov	| ✓ | ✓ | |
+| .mp4	| ✓ | ✓ | |
+| .mpg	| ✓ | ✓ | |
+| .mpeg	| ✓ | ✓ | |
+| .ogv	| ✓ | ✓ | ✓ |
+| .vp8	| ✓ | ✓ | ✓ |
+| .webm	| ✓ | ✓ | ✓ |
+| .wmv	| ✓ | | |
+
 ## See also
 
 * [VideoPlayerFromFile class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_video_player_from_file.html)
+* [More info about video files in Unity](https://docs.unity3d.com/Manual/VideoSources-FileCompatibility.html)

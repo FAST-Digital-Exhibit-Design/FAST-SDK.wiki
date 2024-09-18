@@ -29,6 +29,16 @@ The following settings control how the image is loaded and its `Sprite` is creat
 | └ Sprite Mesh Type | The type of Mesh that Texture Importer generates for a `Sprite`. Same as `TextureImporterSettings.spriteMeshType`. |
 | └ Sprite Border | Border sizes of the generated `Sprites`. Same as `TextureImporterSettings.spriteBorder.` |
 
+## Supported image formats
+
+| Format | Extensions |
+| :--- | :--- |
+| Joint Photographic Experts Group (JPEG) | .jpg / .jpeg |
+| Portable Network Graphics (PNG) | .png |
+
+<!-- TODO: Add support to SDK for: BMP, TIF, TGA, PSD -->
+
 ## See also
 
 * [ImageFromFile class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_image_from_file.html)
+* [More info about image files in Unity](https://docs.unity3d.com/Manual/AssetTypes.html)

@@ -18,7 +18,7 @@ variable.
 
 1. Verify Unity's Api Compatibility Level by navigating to Unity's main 
 menu and selecting **Edit > Project Settings > Player > Other settings**. 
-Under the Configuration heading, set **Api Compatibility Level** to 
+Under the **Configuration** heading, set **Api Compatibility Level** to 
 <b>.NET Framework</b>.
 
 2. Open the Package Manager window by navigating to Unity's main menu 
@@ -44,6 +44,18 @@ from the Unity Package Manager:
     [Releases](https://github.com/FAST-Digital-Exhibit-Design/FAST-SDK/releases) 
     and extract it locally. Then install the FAST SDK package using 
     **Add package from disk** from the Unity Package Manager.
+
+## Support for SDK code comments
+
+The SDK has code comments available to IDEs that parse and display them, 
+but they are not displayed by default for Unity packages due to the way 
+script assemblies are generated. One workaround suggested by Unity is to 
+generate .csproj files by navigating to Unity's main menu and selecting 
+**Edit > Preferences > External Tools**. Under the **Generate .csproj files:** 
+heading, check the box for **Git packages** or **Local packages** depending 
+on how you installed the SDK.
+
+![Screenshot of External Tools settings in Preferences](images/Installation-EnablePackageDocumentation.png)
 
 ## Other helpful resources
 
