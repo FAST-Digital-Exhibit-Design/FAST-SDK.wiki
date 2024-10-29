@@ -43,7 +43,23 @@ root of your Unity project. The relative path will still work if you send
 your Unity project to someone else. On the other hand, you might want to 
 use an absolute path if you want to store your activity files outside of 
 your Unity project, in a place that isn't user specific. For example, in 
-**C:/Exhibits/ProjectName/ActivityName** or something similar. 
+**C:/Exhibits/ProjectName/ActivityName** or something similar.
+
+## Access installation folder names
+
+``` csharp
+// Print the installation folder names
+Debug.Log(InstallationLoader.kApplicationFolder);
+Debug.Log(InstallationLoader.kAssetsFolder);
+Debug.Log(InstallationLoader.kLogsFolder);
+
+// An example of the output this code produces:
+/*
+    Application
+    Assets
+    Logs
+*/
+```
 
 ## See also
 
