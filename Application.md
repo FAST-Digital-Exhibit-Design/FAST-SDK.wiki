@@ -160,7 +160,7 @@ if (assets.ContainsKey(FAST.Application.language)) {
 ```
 
 > [!WARNING]
-> Manually accessing video files is not useful because they can't be stored as an object, just as a file path `string`. This code is  only for demonstration purposes to understand how video file information is stored, but is not something you would ever do. 
+> Manually accessing video files is not useful because they can't be stored as an object, just as a file path `string`. This code is only for demonstration purposes to understand how video file information is stored, but is not something you would ever do. 
 
 ``` csharp
 // Manually access a video file, you must know or be able to look up the full filename.
