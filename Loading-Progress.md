@@ -6,6 +6,9 @@ and the **Startup Prefab**, you shouldn't need to manually add this component.
 Just be sure to verify that you have a **Loading Canvas** for each display that 
 should show startup loading progress.
 
+> [!WARNING]
+> If you find yourself trying to use the **`LoadingProgress`** in code, you may be doing something wrong. Make sure you have reviewed and understand the structure of the [**Startup Prefab**](Startup-Prefab) and the functionality of the **`LoadingProgress`** and [**`LoadingScreenManager`**](Loading-Screen-Manager).
+
 ![Screenshot of LoadingProgress component in Inspector](images/LoadingProgress-Inspector.png)
 
 ## Properties

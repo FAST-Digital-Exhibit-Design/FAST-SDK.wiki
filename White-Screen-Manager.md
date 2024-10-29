@@ -6,6 +6,9 @@ and the **Startup Prefab**, you shouldn't need to manually add this component.
 Just be sure to verify that you have a **White Screen Canvas** for each display 
 that should show a white screen after startup.
 
+> [!WARNING]
+> If you find yourself trying to use the **`WhiteScreenManager`** in code, you may be doing something wrong. Make sure you have reviewed and understand the structure of the [**Startup Prefab**](Startup-Prefab) and the functionality of the **`WhiteScreenManager`** and [**`StartupManager`**](Startup-Manager).
+
 ![Screenshot of WhiteScreenManager component in Inspector](images/WhiteScreenManager-Inspector.png)
 
 ## Properties
