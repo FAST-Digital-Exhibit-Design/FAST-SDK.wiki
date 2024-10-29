@@ -49,7 +49,7 @@ using FAST;
 
 public class CustomStartupLoader : StartupLoader
 {
-    // Add custom attributes
+    // Add custom fields
 
     override protected IEnumerator ExecuteLoad()
     {
