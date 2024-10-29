@@ -54,7 +54,7 @@ Debug.Log(FAST.Application.skin);
 ## Access the settings information
 
 > [!NOTE]
-> You generally should not need manually call **`Application.ReadSettings()`** because the settings are automatically loaded on startup in the **`SettingsLoader`** class.
+> You generally should not need to manually call **`Application.ReadSettings()`** because the settings are automatically loaded on startup in the **`SettingsLoader`** class.
 
 > [!WARNING]
 > Any local references to **`Application.settings`** are invalidated when the settings are read or written, so it is recommended that you get a reference at the entry or re-entry to every function where you need to access the settings.
