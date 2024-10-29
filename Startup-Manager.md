@@ -10,6 +10,9 @@ don't want to show the white screen after startup, remove it from the **Success 
 On the other hand, if you want to trigger another callback on the **Loading Event** or 
 **Success Event**, add it.
 
+> [!WARNING]
+> If you find yourself trying to use the **`StartupManager`** in code, you may be doing something wrong. Make sure you have reviewed and understand the structure of the [**Startup Prefab**](Startup-Prefab) and the functionality of the **`StartupManager`** and [**`StartupLoader`**](Startup-Loader).
+
 ![Screenshot of StartupManager component in Inspector](images/StartupManager-Inspector.png)
 
 ## Properties
@@ -18,7 +21,7 @@ On the other hand, if you want to trigger another callback on the **Loading Even
 | :--- | :--- | :--- | :--- |
 | Loading Event | Calls the function(s) subscribed to this `UnityEvent` when a [**`StartupLoader`**](Startup-Loader) is done loading. This is preconfigured to update the loading progress bar. | | |
 | Success Event | Calls the function(s) subscribed to this `UnityEvent` when all [**`StartupLoaders`**](Startup-Loader) are done loading. This is preconfigured to turn off the loading screen and turn on a a white screen saver (to help reduce display burn-in).| | |
-| Startup Loaders | The list of [**`StartupLoaders`**](Startup-Loader) to load. | X | |
+| Startup Loaders | The list of [**`StartupLoaders`**](Startup-Loader) to load. You don't need to assign this list because it is automatically populated with active child [**`StartupLoaders`**](Startup-Loader) at runtime. | X | |
 
 ## See also
 
