@@ -15,6 +15,29 @@ and [**`SerialConnectionLoader`**](Serial-Connection-Loader) settings.
 | Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 | Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
+## Access the serial connection settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+SerialConnectionSettings serialConnectionSettingsToAccess;
+
+// Access serial connection settings by index
+serialConnectionSettingsToAccess = activitySettings.serialConnectionSettings[0];
+
+// Find serial connection settings by ID
+// The ID for each serial connection is specified in the settings file
+string idToFind = "Arduino";
+
+// Option 1: Using a foreach loop
+foreach (var serialConnectionSettings in activitySettings.serialConnectionSettings) {
+    if (serialConnectionSettings.id.Equals(idToFind)) {
+        serialConnectionSettingsToAccess = serialConnectionSettings;
+    }
+}
+
+// Option 2: Using LINQ
+serialConnectionSettingsToAccess = activitySettings.serialConnectionSettings.Single(x => x.id.Equals(idToFind));
+```
 
 ## Example XML file
 

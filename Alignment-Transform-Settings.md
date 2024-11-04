@@ -12,6 +12,29 @@ The **`AlignmentTransformSettings`** is a data structure to store [**`AlignmentT
 | Rotation (z) | The Z-axis rotation of the [**`AlignmentTransform`**](Alignment-Transform). | | X |
 | Scale (xyz) | The scale of the [**`AlignmentTransform`**](Alignment-Transform). | | X |
 
+## Access the alignment transform settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+AlignmentTransformSettings alignmentTransformSettingsToAccess;
+
+// Access alignment settings by index
+alignmentTransformSettingsToAccess = activitySettings.alignmentSettings[0];
+
+// Find alignment settings by name
+// The name of each alignment transform is specified in the settings file
+string nameToFind = "3D Object";
+
+// Option 1: Using a foreach loop
+foreach (var alignmentTransformSettings in activitySettings.alignmentSettings) {
+    if (alignmentTransformSettings.name.Equals(nameToFind)) {
+        alignmentTransformSettingsToAccess = alignmentTransformSettings;
+    }
+}
+
+// Option 2: Using LINQ
+alignmentTransformSettingsToAccess = activitySettings.alignmentSettings.Single(x => x.name.Equals(nameToFind));
+```
 
 ## Example XML file
 

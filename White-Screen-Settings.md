@@ -18,6 +18,12 @@ The **`WhiteScreenSettings`** is a data structure to store [**`WhiteScreenManage
 | Is Udp Input | Set to `true` if UDP input should dismiss the white screen. | | X |
 | Udp Input Count | The number of UDP datagrams that must be recieved to dismiss the white screen. This can be helpful if the input is noisy or very sensitive. | | X |
 
+## Access the white screen settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+WhiteScreenSettings whiteScreenSettings = activitySettings.whiteScreenSettings;
+```
 
 ## Example XML file
 

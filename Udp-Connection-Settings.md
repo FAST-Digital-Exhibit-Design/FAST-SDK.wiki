@@ -17,6 +17,29 @@ and [**`UdpConnectionLoader`**](Udp-Connection-Loader) settings.
 | Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 | Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
+## Access the UDP connection settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+UdpConnectionSettings udpConnectionSettingsToAccess;
+
+// Access UDP connection settings by index
+udpConnectionSettingsToAccess = activitySettings.udpConnectionSettings[0];
+
+// Find UDP connection settings by ID
+// The ID for each UDP connection is specified in the settings file
+string idToFind = "Computer Vision";
+
+// Option 1: Using a foreach loop
+foreach (var udpConnectionSettings in activitySettings.udpConnectionSettings) {
+    if (udpConnectionSettings.id.Equals(idToFind)) {
+        udpConnectionSettingsToAccess = udpConnectionSettings;
+    }
+}
+
+// Option 2: Using LINQ
+udpConnectionSettingsToAccess = activitySettings.udpConnectionSettings.Single(x => x.id.Equals(idToFind));
+```
 
 ## Example XML file
 

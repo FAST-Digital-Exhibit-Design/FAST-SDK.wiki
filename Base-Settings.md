@@ -28,16 +28,30 @@ be used to derive an activity settings class and add custom settings, if needed.
 can use whatever name you prefer.
 
 ``` csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
 using FAST;
 
 public class ActivitySettings : BaseSettings
 {
     // Add your custom settings here
 }
+```
 
+> [!WARNING]
+> To use **`MarkerTrackingSettings`** and **`MarkerTrackingSettingsLoader`** you must declare an instance of marker tracking settings in your activity settings using the `[XmlIgnore]` attribute.
+
+``` csharp
+[XmlIgnore]
+public MarkerTrackingSettings markerTrackingSettings;
+```
+
+## Access the activity settings
+
+``` csharp
+// Access the settings as the derived class, like ActivitySettings (common)
+ActivitySettings activitySettings = FAST.Application.settings;
+
+// Or, access the settings as BaseSettings (uncommon)
+BaseSettings baseSettings = FAST.Application.settings;
 ```
 
 ## Example XML file

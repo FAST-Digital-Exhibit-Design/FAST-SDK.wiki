@@ -13,6 +13,29 @@ The **`MarkerTrackingSettings`** is a data structure to store [**`MarkerTracking
 | Udp Connection Id | The name of the [**`UdpConnection`**](Udp-Connection) with marker tracking data. | | X |
 | Max Num Markers | The maximum number of markers that this marker tracking system can track. This value can be found in the Computer Vision app. | | X |
 
+## Access the marker tracking settings
+
+> [!WARNING]
+> To use **`MarkerTrackingSettings`** and **`MarkerTrackingSettingsLoader`** you must declare an instance of marker tracking settings in your activity settings using the `[XmlIgnore]` attribute.
+
+``` csharp
+using FAST;
+using System.Xml.Serialization;
+
+public class ActivitySettings : BaseSettings
+{
+    // Add your custom settings here
+
+    [XmlIgnore]
+    public MarkerTrackingSettings markerTrackingSettings;
+}
+```
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+MarkerTrackingSettings markerTrackingSettings = activitySettings.markerTrackingSettings;
+```
+
 ## Example XML file
 
 This is an example of the **`MarkerTrackingSettings`** in the **Geology-MarkerTracking-settings.xml** 

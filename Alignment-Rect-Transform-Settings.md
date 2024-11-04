@@ -12,6 +12,35 @@ The **`AlignmentRectTransformSettings`** is a data structure to store [**`Alignm
 | :--- | :--- | :--- | :--- |
 | Size (x, y) | The size of the [**`AlignmentRectTransform`**](Alignment-Rect-Transform). | | X |
 
+## Access the alignment rect transform settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+AlignmentRectTransformSettings alignmentRectTransformSettingsToAccess;
+
+// Access alignment settings by index
+if (activitySettings.alignmentSettings[0].GetType().Equals(typeof(AlignmentRectTransformSettings))) {
+    alignmentRectTransformSettingsToAccess = activitySettings.alignmentSettings[0] as AlignmentRectTransformSettings;
+}
+
+// Find alignment settings by name
+// The name of each alignment transform is specified in the settings file
+string nameToFind = "2D Object";
+
+// Option 1: Using a foreach loop
+foreach (var alignmentTransformSettings in activitySettings.alignmentSettings) {
+    if (alignmentTransformSettings.name.Equals(nameToFind) && 
+        alignmentTransformSettings.GetType().Equals(typeof(AlignmentRectTransformSettings))) {
+        alignmentRectTransformSettingsToAccess = alignmentTransformSettings as AlignmentRectTransformSettings;
+    }
+}
+
+// Option 2: Using LINQ
+alignmentRectTransformSettingsToAccess = activitySettings.alignmentSettings.Single(
+    x => x.name.Equals(nameToFind) && 
+    x.GetType().Equals(typeof(AlignmentRectTransformSettings))) as AlignmentRectTransformSettings;
+```
+
 ## Example XML file
 
 This is an example of the **`AlignmentRectTransformSettings`** section of the activity settings.

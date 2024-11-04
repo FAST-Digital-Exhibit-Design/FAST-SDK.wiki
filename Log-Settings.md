@@ -10,6 +10,12 @@ The **`LogSettings`** is a data structure to store logging settings.
 | Is Logging | Set to `true` if the previous Unity Player log should be saved to [**`InstallationLoader`**](Installation-Loader)**`.logsDirectory`** on startup. | | X |
 | Number Of Logs | The number of logs to save before overwriting the oldest one. | | X |
 
+## Access the log settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+LogSettings logSettings = activitySettings.logSettings;
+```
 
 ## Example XML file
 

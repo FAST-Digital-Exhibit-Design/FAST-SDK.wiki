@@ -13,6 +13,12 @@ The **`DisplaySettings`** is a data structure to store [**`DisplayLoader`**](Dis
 | Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 | Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
+## Access the display settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+DisplaySettings displaySettings = activitySettings.displaySettings;
+```
 
 ## Example XML file
 

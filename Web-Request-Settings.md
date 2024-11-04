@@ -14,6 +14,29 @@ and [**`WebRequestLoader`**](Web-Request-Loader) settings.
 | Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 | Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
+## Access the web request settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+WebRequestSettings webRequestSettingsToAccess;
+
+// Access web request settings by index
+webRequestSettingsToAccess = activitySettings.webRequestSettings[0];
+
+// Find web request settings by ID
+// The ID for each web request is specified in the settings file
+string idToFind = "Web Server";
+
+// Option 1: Using a foreach loop
+foreach (var webRequestSettings in activitySettings.webRequestSettings) {
+    if (webRequestSettings.id.Equals(idToFind)) {
+        webRequestSettingsToAccess = webRequestSettings;
+    }
+}
+
+// Option 2: Using LINQ
+webRequestSettingsToAccess = activitySettings.webRequestSettings.Single(x => x.id.Equals(idToFind));
+```
 
 ## Example XML file
 

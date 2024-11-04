@@ -15,6 +15,12 @@ and [**`AssetsLoader`**](Assets-Loader) settings.
 | Replacement Error Message | A message that will replace the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 | Suffix Error Message | A message that will be added after the [**`LoadingProgress`**](Loading-Progress) error message at runtime. | | X |
 
+## Access the asset settings
+
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+AssetSettings assetSettings = activitySettings.assetSettings;
+```
 
 ## Example XML file
 
