@@ -1,26 +1,11 @@
 The **`BaseSettings`** is a base class for activity settings which should 
-be used to derive custom activity settings.
+be used to derive an activity settings class and add custom settings, if needed.
 
 > [!WARNING]
 > You must create an activity settings class that derives from **`BaseSettings`**. 
 > You also must have a ***skinName*-settings.xml** file in the root of 
 > each content skin directory. See [File Structure](File-Structure) for 
 > more details about the FAST file structure.
-
-Derive from this class to create your activity settings.
-
-``` csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using FAST;
-
-public class ActivitySettings : BaseSettings
-{
-    // Add your custom settings here
-}
-
-```
 
 ## Properties
 
@@ -35,6 +20,25 @@ public class ActivitySettings : BaseSettings
 | Udp Connection Settings | The list of [**`UdpConnectionSettings`**](Udp-Connection-Settings) for each [**`UdpConnection`**](Udp-Connection) in the activity. | | X |
 | Serial Connection Settings | The list of [**`SerialConnectionSettings`**](Serial-Connection-Settings) for each [**`SerialConnection`**](Serial-Connection) in the activity. | | X |
 | Alignment Settings | The list of [**`AlignmentTransformSettings`**](Alignment-Transform-Settings) and [**`AlignmentRectTransformSettings`**](Alignment-Rect-Transform-Settings) for each [**`AlignmentTransform`**](Alignment-Transform) and [**`AlignmentRectTransform`**](Alignment-Rect-Transform) in the activity. | | X |
+
+## Derive your activity settings class
+
+> [!NOTE]
+> The derived class in the example below is called `ActivitySettings`, but you 
+can use whatever name you prefer.
+
+``` csharp
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using FAST;
+
+public class ActivitySettings : BaseSettings
+{
+    // Add your custom settings here
+}
+
+```
 
 ## Example XML file
 
