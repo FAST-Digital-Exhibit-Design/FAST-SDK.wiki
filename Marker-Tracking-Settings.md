@@ -15,6 +15,11 @@ The **`MarkerTrackingSettings`** is a data structure to store [**`MarkerTracking
 
 ## Access the marker tracking settings
 
+``` csharp
+ActivitySettings activitySettings = FAST.Application.settings;
+MarkerTrackingSettings markerTrackingSettings = activitySettings.markerTrackingSettings;
+```
+
 > [!WARNING]
 > To use **`MarkerTrackingSettings`** and **`MarkerTrackingSettingsLoader`** you must declare an instance of marker tracking settings in your activity settings using the `[XmlIgnore]` attribute.
 
@@ -29,11 +34,6 @@ public class ActivitySettings : BaseSettings
     [XmlIgnore]
     public MarkerTrackingSettings markerTrackingSettings;
 }
-```
-
-``` csharp
-ActivitySettings activitySettings = FAST.Application.settings;
-MarkerTrackingSettings markerTrackingSettings = activitySettings.markerTrackingSettings;
 ```
 
 ## Example XML file
