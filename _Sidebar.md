@@ -28,16 +28,16 @@
 * **[Auto-Refresh Settings](Auto-Refresh-Settings)**
 * **[Config Settings](Config-Settings)**
 * **[Base Settings](Base-Settings)**
-* **[Log Settings](Log-Settings)**
-* **[Display Settings](Display-Settings)**
-* **[Asset Settings](Asset-Settings)**
-* **[Serial Connection Settings](Serial-Connection-Settings)**
-* **[Udp Connection Settings](Udp-Connection-Settings)**
-* **[Web Request Settings](Web-Request-Settings)**
-* **[Alignment Transform Settings](Alignment-Transform-Settings)**
-* **[Alignment Rect Transform Settings](Alignment-Rect-Transform-Settings)**
-* **[Marker Tracking Settings](Marker-Tracking-Settings)**
-* **[White Screen Settings](White-Screen-Settings)**
+  * **[Log Settings](Log-Settings)**
+  * **[Display Settings](Display-Settings)**
+  * **[Asset Settings](Asset-Settings)**
+  * **[Serial Connection Settings](Serial-Connection-Settings)**
+  * **[Udp Connection Settings](Udp-Connection-Settings)**
+  * **[Web Request Settings](Web-Request-Settings)**
+  * **[Alignment Transform Settings](Alignment-Transform-Settings)**
+  * **[Alignment Rect Transform Settings](Alignment-Rect-Transform-Settings)**
+  * **[Marker Tracking Settings](Marker-Tracking-Settings)**
+  * **[White Screen Settings](White-Screen-Settings)**
 
 ## Assets
 * **[Asset From File](Asset-From-File)**
