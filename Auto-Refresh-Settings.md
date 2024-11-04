@@ -18,6 +18,35 @@ so the settings aren't constantly being refreshed unnecessarily.
 | On Refresh Settings | Calls the function(s) subscribed to this `UnityEvent` when the activity settings are refreshed. |
 | Refresh Rate Seconds | The refresh rate in seconds. |
 
+## Access updated settings using **`OnRefreshSettings()`** event
+
+To access settings when they are automatically refreshed, create a public 
+function where you will access and use **`FAST.Application.settings`**. Make 
+sure your function is a member of a component that is attached to an instanced 
+`GameObject`.
+
+``` csharp
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Example_AutoRefreshSettings : MonoBehaviour
+{
+    public void OnAutoRefreshSettings()
+    {
+        ActivitySettings settings = FAST.Application.settings;
+        
+        // Do something with the settings that have been refreshed. 
+        _ = settings.myCustomValue;
+    }
+}
+```
+
+Then assign the `GameObject` and the function as a callback on the 
+**`OnRefreshSettings()`** event.
+
+![Screenshot of OnRefreshSettings() event assigned in Inspector](images/AutoRefreshSettings-Example-OnRefreshSettings.png)
+
 ## See also
 
 * [AutoRefreshSettings class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_auto_refresh_settings.html)
