@@ -1,3 +1,6 @@
+> [!CAUTION]
+> **`SpriteFromFile`** is not available yet, but will be added to the SDK soon.
+
 The **`SpriteFromFile`** is a class to help use an image asset loaded from the 
 file system for the current skin in multiple languages. The image asset is 
 imported as a Sprite.
@@ -33,6 +36,19 @@ The following settings control how the image is loaded and its `Sprite` is creat
 | Portable Network Graphics (PNG) | .png |
 
 <!-- TODO: Add support to SDK for: BMP, TIF, TGA, PSD -->
+
+## Access the sprite
+
+``` csharp
+// Print the name of the sprite loaded from file
+Sprite sprite = spriteFromFile.sprite;
+Debug.Log(sprite.name);
+
+// An example of the output this code produces:
+/*
+    Demo-EN-Info.png
+*/
+```
 
 ## See also
 

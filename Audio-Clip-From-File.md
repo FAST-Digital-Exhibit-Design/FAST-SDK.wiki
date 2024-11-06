@@ -33,6 +33,19 @@ file system for the current skin in multiple languages.
 Then update documentation.
 -->
 
+## Access the audio clip
+
+``` csharp
+// Print the name of the audio clip loaded from file
+AudioClip audioClip = audioClipFromFile.audioClip;
+Debug.Log(audioClip.name);
+
+// An example of the output this code produces:
+/*
+    Demo-EN-Info-Narration.mp3
+*/
+```
+
 ## See also
 
 * [AudioClipFromFile class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_audio_clip_from_file.html)

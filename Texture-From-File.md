@@ -22,6 +22,19 @@ imported as a `Texture2D`.
 
 <!-- TODO: Add support to SDK for: BMP, TIF, TGA, PSD -->
 
+## Access the texture
+
+``` csharp
+// Print the name of the texture loaded from file
+Texture2D texture = textureFromFile.texture;
+Debug.Log(texture.name);
+
+// An example of the output this code produces:
+/*
+    Demo-EN-Info.png
+*/
+```
+
 ## See also
 
 * [TextureFromFile class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_texture_from_file.html)
