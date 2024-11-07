@@ -21,7 +21,7 @@ are defined. Otherwise the Inspector values are used.
 | Is Overwite | Set to `true` if the incoming data should overwrite the previous data. Otherwise the data will added to **`SerialConnection.Data`** in the order it is recieved. | | |
 | Is Logging | Set to `true` if all serial activity should be logged to the Editor Console or Player log. Recieved messages are not logged because the communication may be too frequent. | | |
 
-## Access a Serial connection
+## Access a serial connection
 
 ``` csharp
 SerialConnection serialConnectionToAccess;
@@ -77,7 +77,7 @@ if (data != null && data.Count > 0) {
 */
 ```
 
-Or, you can can subscribe to an event (`UnityAction`) that call functions when data is received:
+Or, you can can subscribe to an event (`UnityAction`) that calls functions when data is received:
 
 > [!CAUTION]
 > Communication might be frequent because **`SerialConnection`** receives data on a separate thread, but these callbacks execute on Unity's main thread. Use **`SerialConnection.isOverwrite`** to only invoke this event on the most recent data received.
