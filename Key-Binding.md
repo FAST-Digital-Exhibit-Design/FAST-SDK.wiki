@@ -6,9 +6,6 @@ state affects all **`KeyBinding`** components in the scene.
 > [!CAUTION]
 > The enabled state of a **`KeyBinding`** component ultimately determines if a **`KeyBinding`** applies. Set any **`KeyBinding`** components to **disabled** if they should not apply on startup, or explicitly call **`KeyBinding.SetDefaultState()`** or **`KeyBinding.SetState()`** immediately after startup.
 
-> [!WARNING]
-> Key presses are evaluated invidually, instead of as combinations. These means that if there are key presses defined for **A** and **Shift**+**A**, then both will be triggered if **Shift**+**A** is pressed. We hope to change this behavior in the future.
-
 ![Screenshot of KeyBinding component in Inspector](images/KeyBinding-Inspector.png)
 
 ## Properties
