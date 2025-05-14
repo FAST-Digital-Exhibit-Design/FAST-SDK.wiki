@@ -14,7 +14,7 @@ where this activity is installed.
 
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
-| Editor Install Directory | The directory with the activity file structure to use while developing in the Unity Editor. The path can be absolute or relative to the Unity project folder. | | |
+| Editor Install Directory | The directory with the activity file structure to use while developing in the Unity Editor. The path can be absolute or relative to the Unity project folder and can include Environment variables. | | |
 | Activity Directory | The path to the root folder where this activity is installed. | X | |
 | Application Directory | The path to the Application folder where this activity is installed. | X | |
 | Assets Directory | The path to the Assets folder where this activity is installed. | X | |
@@ -44,6 +44,10 @@ your Unity project to someone else. On the other hand, you might want to
 use an absolute path if you want to store your activity files outside of 
 your Unity project, in a place that isn't user specific. For example, in 
 **C:/Exhibits/ProjectName/ActivityName** or something similar.
+
+To use an Environment variable, replace the part of the path represented by 
+the Environment variable with its name surronded by **%** symbols. For example, 
+**%OneDrive%\Builds\FAST\ObjectInvestigation\v1** or something similar.
 
 ## Access installation folder names
 
