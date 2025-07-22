@@ -64,14 +64,14 @@ audioPlayer.Play(audioClips);
 ``` csharp
 AudioPlayer audioPlayer;
 
-// Stoping the audio player won't clear the playlist
+// Stopping the audio player won't clear the playlist
 audioPlayer.Stop();
 ```
 
 ## Add a pause clip to a playlist
 
-Sometimes, you may need to insert a pause or empty audio clip into the playlist. 
-Use the **`AudioClipExtensions`**(Audio-Clip-Extensions) for this:
+If you need to insert a pause or empty audio clip into the playlist, use the 
+[**`AudioClipExtensions`**](Audio-Clip-Extensions):
 
 ``` csharp
 AudioPlayer audioPlayer;
@@ -83,8 +83,8 @@ audioPlayer.AddToPlaylist(AudioClipExtensions.CreatePauseClip(pauseSeconds));
 
 ## Add a multi-channel audio clip to a playlist
 
-Sometimes, you may need to add an audio clip that plays through specific 
-channels into the playlist. Use the **`AudioClipExtensions`**(Audio-Clip-Extensions) 
+Sometimes, you may want to add an audio clip that plays through specific 
+channels into the playlist. Use the [**`AudioClipExtensions`**](Audio-Clip-Extensions) 
 for this:
 
 ``` csharp
