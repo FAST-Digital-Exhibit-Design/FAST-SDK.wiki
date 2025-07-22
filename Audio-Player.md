@@ -28,6 +28,74 @@ doesn't exist on the `GameObject`.
 | On Clip End | Calls the function(s) subscribed to this `UnityEvent` when an `AudioClip` reaches the end. The `string` parameter passed into the callback function(s) is the name of the `AudioClip` that reached the end. | | |
 | Playlist | The list of `AudioClips` that are playing or queued to play when the **`AudioPlayer`** begins playing. This attribute is primarily to make the playlist visible in the Inspector at runtime. Use the **`AudioPlayer`** functions to modify the playlist. | X | |
 
+## Create a playlist
+
+Both methods shown below for creating a playlist are equivalent:
+
+``` csharp
+AudioPlayer audioPlayer;
+AudioClip[] audioClips;
+
+// Option 1: Create a playlist by adding each audio clip
+audioPlayer.ClearPlaylist();
+audioPlayer.AddToPlaylist(audioClips[0]);
+audioPlayer.AddToPlaylist(audioClips[1]);
+audioPlayer.AddToPlaylist(audioClips[2]);
+
+// Option 2: Create a playlist from an array of audio clips
+audioPlayer.NewPlaylist(audioClips);
+```
+
+## Play a playlist
+
+``` csharp
+AudioPlayer audioPlayer;
+AudioClip[] audioClips;
+
+// Option 1: Play an existing playlist
+audioPlayer.Play();
+
+// Option 2: Create a new playlist from an array of audio clips and play it
+audioPlayer.Play(audioClips);
+```
+
+## Stop the audio player
+
+``` csharp
+AudioPlayer audioPlayer;
+
+// Stoping the audio player won't clear the playlist
+audioPlayer.Stop();
+```
+
+## Add a pause clip to a playlist
+
+Sometimes, you may need to insert a pause or empty audio clip into the playlist. 
+Use the **`AudioClipExtensions`**(Audio-Clip-Extensions) for this:
+
+``` csharp
+AudioPlayer audioPlayer;
+float pauseSeconds = 5.0f;
+
+// Create a 5 second pause clip and add it to the playlist
+audioPlayer.AddToPlaylist(AudioClipExtensions.CreatePauseClip(pauseSeconds));
+```
+
+## Add a multi-channel audio clip to a playlist
+
+Sometimes, you may need to add an audio clip that plays through specific 
+channels into the playlist. Use the **`AudioClipExtensions`**(Audio-Clip-Extensions) 
+for this:
+
+``` csharp
+AudioPlayer audioPlayer;
+AudioClip[] audioClips;
+bool[] channels = new[] { false, true };
+
+// Create a multi-channel clip that plays through channel 2, but not channel 1, 
+// and add it to the playlist
+audioPlayer.AddToPlaylist(audioClips[0].CreateChannelClip(channels));
+```
 
 ## See also
 
