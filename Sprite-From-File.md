@@ -1,6 +1,3 @@
-> [!CAUTION]
-> **`SpriteFromFile`** is not available yet, but will be added to the SDK soon.
-
 The **`SpriteFromFile`** is a class to help use an image asset loaded from the 
 file system for the current skin in multiple languages. The image asset is 
 imported as a Sprite.
