@@ -98,7 +98,7 @@ static void CallbackFunction(string message)
     Debug.Log(message);
 }
 
-// An example of the output this code produces:
+// An example of the output this code produces when 3 messages are received:
 /*
     Anonymous callback function
     Message 1
@@ -128,7 +128,7 @@ serialConnection.Send("Message 2.");
 serialConnection.SendAsLine("Message 3.");
 serialConnection.SendAsLine("Message 4.");
 
-// An example of the output this code produces:
+// An example of the formatting this code produces:
 /*
     Message 1.Message 2.
 
