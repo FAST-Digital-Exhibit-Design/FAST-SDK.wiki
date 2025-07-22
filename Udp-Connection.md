@@ -176,12 +176,12 @@ udpConnection.Send(BitConverter.GetBytes(2.0f));
 udpConnection.id = "Computer Vision";
 udpConnection.localReceivePort = 60000;
 udpConnection.localSendPort = 60001;
-udpConnection.remoteIpAddress = "0.0.0.0";
+udpConnection.remoteIpAddress = "127.0.0.1";
 udpConnection.remotePort = 50000;
 udpConnection.isLogging = false;
 ```
 
-## Manually open a serial connection
+## Manually open a UDP connection
 
 > [!NOTE]
 > A corresponding **`UdpConnectionLoader`** will open a **`UdpConnection`** on startup.
