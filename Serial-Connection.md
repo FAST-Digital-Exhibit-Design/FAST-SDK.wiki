@@ -14,7 +14,7 @@ are defined. Otherwise the Inspector values are used.
 | Property | Description | Assigned at runtime | Assigned from settings |
 | :--- | :--- | :--- | :--- |
 | Id | Identifies this instance. | | X |
-| Com Port | The COM port to use for serial communication. | | X |
+| Port | The port to use for serial communication. | | X |
 | Baud Rate | The baud rate to use for serial communication. | | X |
 | Read Timeout | The number of milliseconds before a time-out occurs when a read operation does not finish. | | |
 | Wite Timeout | The number of milliseconds before a time-out occurs when a write operation does not finish. | | |
@@ -145,7 +145,7 @@ serialConnection.SendAsLine("Message 4.");
 ``` csharp
 // Configure the SerialConnection and serial port attributes
 serialConnection.id = "Arduino Uno";
-serialConnection.comPort = 5;
+serialConnection.port = "COM5";
 serialConnection.baudRate = SerialConnection.BaudRates._19200;
 serialConnection.readTimeout = 10;
 serialConnection.writeTimeout = 10;

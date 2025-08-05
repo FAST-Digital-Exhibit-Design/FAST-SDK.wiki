@@ -13,8 +13,8 @@ The **`SerialConnectionLoader`** component verifies and opens a serial port conn
 | Max Attempts | The number of times the specified COM port will be tried before searching for another connected COM port. Also, the number of times that the COM port found in the search will be tried before failing. |
 | Search Method | The search method that will be used if connecting to the specified COM port fails. |
 | └ None  | Other ports won't be searched. |
-| └ First Available | The search will start on `COM3` and increment by 1 until a connection is made or `COM256` is reached. |
-| └ First Named  | A lookup table of serial device name and port number will be made. Then the table will be searched for the first device name that matches the specified search name. |
+| └ First Available | The search will start on `COM3` and increment by 1 until a connection is made or `COM256` is reached. This is only available on Windows. |
+| └ First Named  | A lookup table of serial device names and ports will be made. Then the table will be searched for the first device name that matches the specified search name. This is only available on Windows. |
 | Search Name | The name of the serial device to search for if connecting to the specified COM port fails. This is only available when **Search Method** is set to **First Named**. |
 
 ## See also
