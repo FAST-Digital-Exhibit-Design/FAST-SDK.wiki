@@ -1,11 +1,12 @@
 ## System Requirements
 
-> [!NOTE]
-> Other system configurations may work but were not tested.
-
 * Microsoft Windows 10 or 11
 * Unity Editor 2022.3.0 or later
 * [NaughtyAttributes](https://github.com/dbrizov/NaughtyAttributes) Unity package
+
+> [!NOTE]
+> Mac support was tested on macOS Sequoia 15.4 with Apple Silicon. Other system 
+configurations may work but were not tested.
 
 ## Procedure
 
