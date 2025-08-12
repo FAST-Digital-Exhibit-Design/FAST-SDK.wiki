@@ -5,7 +5,7 @@
 * **[Key Concepts](Key-Concepts)**
 * **[File Structure](File-Structure)**
 * **[Hello World](Hello-World-Example)**
-* **[FAST-Table](FAST-Table)**
+* **[FAST Table](FAST-Table)**
 
 ## Startup
 * **[Startup Process](Startup-Process)**
