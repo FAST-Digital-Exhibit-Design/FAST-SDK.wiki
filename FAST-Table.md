@@ -6,7 +6,7 @@ common alignment issues.
 
 ## Infrastructure Areas
 
-![Diagram showing the projector, table, controls, and camera area dimensions measured in feet and pixels](images/FAST-Table-Dimensions.png)
+![Diagram showing the projector, table, controls, and camera area dimensions measured in feet and pixels](images/TableExample-Dimensions.png)
 
 | Infrastructure Area | Physical Dimensions | Pixel Dimensions | Pixel Density| Aspect Ratio |
 | :--- | :--- | :--- | :--- | :--- |
