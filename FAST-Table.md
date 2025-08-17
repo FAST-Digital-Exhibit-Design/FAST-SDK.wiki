@@ -45,6 +45,11 @@ interactive designs where the table can be used from all sides.
 would be a good time to do that and make sure you understand the general setup 
 of the SDK in Unity.
 
+### Before you begin
+
+* Setup a Unity project using the FAST SDK with at least a Startup scene.
+* These steps will assume you have completed the [Hello World Example](Hello-World-Example).
+
 ### 1. Create an Activity scene using the Table scene in the SDK:
 
 * Use a scene template to create the Table scene by navigating to 
@@ -56,7 +61,7 @@ then select the **Create** button.
 * Save the scene by navaigating Unity's main menu and selecting 
 **File > Save As**. Name it however you want.
 
-  ![Screenshot of New Scene creation screen in Unity](images/HelloWorldExample-CreateScene.png)
+  ![Screenshot of New Scene creation screen in Unity](images/TableExample-CreateScene.png)
 
   **OR**
 
@@ -68,9 +73,29 @@ project's **Assets** folder to copy it.
 
 * Right-click on your copy of the Table scene to rename it however you want.
 
-  ![Screenshot of FAST Table scene screen in Project window](images/HelloWorldExample-CopyScene.png)
+  ![Screenshot of FAST Table scene screen in Project window](images/TableExample-CopyScene.png)
 
-### 2. Customizing the Table scene
+### 2. Assign the scene loading order:
+
+* Navigate to Unity's main menu and select **FAST > Change After Startup Scene (Scene 1)...** 
+to open the **Build Settings** window.
+
+* Verify that your Startup and FAST Table scenes are listed in the 
+**Build Settings** window under **Scenes In Build**. If not, drag 
+and drop either missing scene to add it.
+
+* Within the **Scenes In Build** section, drag and drop the scenes 
+to reorder them so the Startup scene is index `0` and the FAST Table scene 
+is index `1`.
+
+* If you have an Activity scene from the [Hello World Example](Hello-World-Example), 
+you can uncheck it to disable it or remove it from the list.
+
+* Close the **Build Settings** window when you are finished.
+
+  ![Screenshot of the Scenes In Build in the Build Settings window](images/TableExample-AssignScenes.png)
+
+### 3. Customizing the Table scene
 
 #### Game Window
 
