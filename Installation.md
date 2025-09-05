@@ -20,19 +20,28 @@ variable.
 1. Verify Unity's Api Compatibility Level by navigating to Unity's main 
 menu and selecting **Edit > Project Settings > Player > Other settings**. 
 Under the **Configuration** heading, set **Api Compatibility Level** to 
-<b>.NET Framework</b>.
+**.NET Framework**.
 
 2. Open the Package Manager window by navigating to Unity's main menu 
 and selecting **Window > Package Manager**.
 
-3. Install the NaughtyAttributes package using **Add package from git URL** 
+3. Under the **In Project** list of packages, find and remove **Input System**. 
+When prompted, restart the Unity Editor.
+
+4. Navigate to the **Assets** folder in the **Project** window and delete 
+`InputSystem_Actions`, if the file exists.
+
+5. Open the Package Manager window again by navigating to Unity's main menu 
+and selecting **Window > Package Manager**.
+
+6. Install the NaughtyAttributes package using **Add package from git URL** 
 from the Unity Package Manager:
 
     ```
     https://github.com/dbrizov/NaughtyAttributes.git#upm
     ```
 
-4. Install the FAST SDK package using **Add package from git URL** 
+7. Install the FAST SDK package using **Add package from git URL** 
 from the Unity Package Manager:
 
     ```
