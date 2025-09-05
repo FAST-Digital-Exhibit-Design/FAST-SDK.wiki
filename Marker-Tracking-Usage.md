@@ -1,5 +1,14 @@
 ## Unity Setup
 
+> [!NOTE]
+> If you haven't reviewed the [FAST Table](FAST-Table) setup, now would be a good time 
+to do that and make sure you understand the general setup of interactive table experiences.
+
+### Before you begin
+
+* Setup a Unity project using the FAST SDK with a Startup scene and Activity scene.
+* These steps will assume you have completed the [FAST Table](FAST-Table) setup.
+
 ### 1. Configure Marker Tracking Settings
 
 #### Add or enable a UDP connection loader in the Startup scene
@@ -89,5 +98,29 @@ file from the **FAST Object Investigation** template.
       <MaximumNumberOfMarkers>24</MaximumNumberOfMarkers>
   </MarkerTrackingSettings>
   ```
+
+### 2. Configure Marker Tracking System
+
+#### Add a Marker Tracking System Prefab to the Activity scene
+
+* If you followed along with the [FAST Table](FAST-Table) setup, then you 
+will already have a [Marker Tracking System](Marker-Tracking-System).
+
+* If not, you can add a pre-configured **`MarkerTrackingSystem`** Game Object by 
+navigating to Unity's **Project** window and copying the **Marker Tracking System Prefab** 
+found in **Packages > FAST SDK > Assets > Scenes**. Drag and drop it into your 
+Activity scene at the root to use it.
+
+* Once added to your scene, you should unpack the prefab by right-clicking on it 
+in the **Hierarchy** window and selecting **Prefab > Unpack Completely**.
+
+#### Customizing the Marker Tracking System
+
+* Select the child **Marker Canvas** GameObject and add a **Render Camera** to 
+the Canvas component (usually this is the **Main Camera**). Or customize the 
+**Render Mode** as desired.
+
+* If you want the tracking area to be adjustable in the Activity settings, add 
+an **`AlignmentRectTransform`** to the child **Tracking Area** GameObject.
 
 ## Connecting to the Computer Vision application

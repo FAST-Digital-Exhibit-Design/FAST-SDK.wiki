@@ -32,7 +32,7 @@ scene at the root to use it.
 
 > [!IMPORTANT]
 > When using the **Marker Tracking System Prefab**, you still need to assign 
-> the **`MarkerTrackingSystem.udpConnection`** property.
+> the **`MarkerTrackingSystem.udpConnection`** property using the [**`MarkerTrackingSettings`**](Marker-Tracking-Settings).
 
 | Game Object | Description |
 | :--- | :--- |
