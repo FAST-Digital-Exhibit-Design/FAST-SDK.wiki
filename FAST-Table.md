@@ -77,7 +77,7 @@ project's **Assets** folder to copy it.
 
 ### 2. Assign the scene loading order:
 
-* Navigate to Unity's main menu and select **FAST > Change After Startup Scene (Scene 1)...** 
+* Navigate to Unity's main menu and select **FAST > Change Startup Scene (Scene 0) or Activity Scene (Scene 1)...** 
 to open the **Build Settings** window.
 
 * Verify that your Startup and FAST Table scenes are listed in the 

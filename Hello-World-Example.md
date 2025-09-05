@@ -44,8 +44,7 @@ project's **Assets** folder to copy it.
 
 ### 3. Assign scene loading order:
 
-* Navigate to Unity's main menu and select **FAST > Change Startup Scene (Scene 0)...** 
-to open the **Build Settings** window.
+* Navigate to Unity's main menu and select **FAST > Change Startup Scene (Scene 0) or Activity Scene (Scene 1)...** to open the **Build Settings** window.
 
 * Verify that your Startup and Activity scenes are listed in the 
 **Build Settings** window under **Scenes In Build**. If not, drag 
@@ -61,7 +60,7 @@ is index `1`.
 
 ### 4. Auto-load the Startup when entering Editor play mode:
 
-* Navigate to Unity's main menu and select **FAST > Auto-Load Start Scene on Play (Scene 0)** 
+* Navigate to Unity's main menu and select **FAST > Auto-Load Startup Scene on Play (Scene 0)** 
 to automatically load the Start scene regardless of which scene you 
 have open when you enter Play mode. This gurantess that the Editor 
 will load the Startup scene, then the Activity scene just like a 
