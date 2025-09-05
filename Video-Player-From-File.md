@@ -22,6 +22,9 @@ doesn't exist on the `GameObject`.
 > [!IMPORTANT]
 > H.264 is the optimal supported video codec for most platforms. It offers the best cross-platform compatibility, but the Linux Editor doesn’t support this codec. For Linux, the optimal encoding is a .webm container using VP8 for video tracks and Vorbis for audio.
 
+> [!CAUTION]
+> H.265 is only supported in Unity if it's already installed on your system. Unity might only support the 'hev1' version of the codec, but not the 'hvc1' version. For Windows, you can [buy Microsoft's HEVC Video Extensions from the Microsoft Store](https://apps.microsoft.com/detail/9nmzlz57r3t7?hl=en-US&gl=US).
+
 | Extension	| Windows |	macOS | Linux |
 | :--- | :--- | :--- | :--- |
 | .asf	| ✓ | | |
@@ -41,3 +44,4 @@ doesn't exist on the `GameObject`.
 
 * [VideoPlayerFromFile class reference](https://fast-digital-exhibit-design.github.io/FAST-SDK-Documentation/class_f_a_s_t_1_1_video_player_from_file.html)
 * [More info about video files in Unity](https://docs.unity3d.com/Manual/VideoSources-FileCompatibility.html)
+* [More info about H.265 support in Unity](https://discussions.unity.com/t/h-265-video-codec-not-quite-supported/803832)
